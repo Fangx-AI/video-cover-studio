@@ -59,7 +59,7 @@ agent-skills codex editable-templates chinese-typography image-generation refere
 
 单独准备酒红/纸白的**1280×640**分享图，以“小红书封面 Skill”为主标题，突出实体名、知识/经验分享封面和实际成品。按GitHub官方建议使用PNG/JPG/GIF、文件小于1MB；最低推荐尺寸为640×320，1280×640效果更佳。提交图片文件和设置Social preview是两件事，需要在仓库Settings的Social preview中上传。[GitHub社交预览说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview)
 
-**当前状态：Social preview尚未上传。** 它属于仓库外部设置，不因本轮文档与图片提交而自动完成；完成后应单独记录实际上传及预览结果。
+**当前状态：分享图已生成，Social preview尚未上传。** 浏览器工具在选择已有标签和创建预览时连续超时；未更改现有设置。图片为1280×640、332,910字节，见[分享图](images/social-preview.png)。页面验证范围见[本轮发布验证](readme-validation.md)。
 
 ## 所有文案共用的事实表
 
