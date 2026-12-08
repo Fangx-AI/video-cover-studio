@@ -1,173 +1,131 @@
-# 墨芽封面工作室 / Video Cover Studio
+# 墨芽封面工作室｜小红书封面制作 Skill
 
-把墨芽的真实封面资料、逐图分析方法和可编辑排版，迁移成一套可本地运行的 **Agent Skill**。从视频、逐字稿、文章或已有封面出发，先找相关案例、看懂构图，再做符合内容的封面，并沿用户认可的版本修改。
+**把你的内容，做成让人想点开的封面。**
 
-适用于小红书、抖音、视频号、B站等平台。图库检索与模板排版在本地运行，无需原网站登录或私人云端；人物、界面和作品海报使用当前 Agent 已有、获授权的图像工具。技能提供创作流程与工具，不训练独立模型；传播效果需要实际发布数据验证。
+**MOYA Video Cover Studio** 是面向小红书创作者的 Agent Skill。把知识文稿、经验分享、教程或已有图片交给 Agent，先参考相关案例，再做大字标题、人物抠图、截图标注或知识笔记封面，沿你选中的版本继续修改。
 
-## 包含什么
+[**开始制作 ↓**](#开始制作) · [**看完整作品集 →**](docs/SHOWCASE.md) · [English](docs/README.en.md)
 
-- **内容与标题提炼**：确定给谁看、解决什么困惑，以及内容能够兑现的一个主承诺。
-- **全量标题结构提取**：按5,485篇独立笔记计算六类标题词面结构，提供真实例子；数字可能是版本号，不自动当作步骤或效果承诺。
-- **真实封面案例检索**：按主题、领域、工具、人群和历史可见点赞筛选，返回本地图片、原帖与匹配依据。
-- **逐张视觉拆解**：新封面默认检索并实际查看 **3–5 张相关图片**，分析标题层级、构图、色彩、人物和界面证据，再提出可区分的方案。
-- **12 套真实文字排版**：共 51 个默认页面，可编辑标题、眉题、正文、颜色、字体类别和版式，实际渲染 SVG、HTML 与 PNG。
-- **人物与界面封面**：保留人物身份，按授权轻微美化；准确区分真实截图和生成示意。
-- **认可图迭代与多比例适配**：改字、局部修图、3:4 和 4:3 分别排版，读取成品像素验收。已有认可图的局部修改不重新选风格。
-- **按需配套文案**：用户提出时补平台标题、简介与话题。
+![墨芽封面工作室：科技、AI工具、自媒体、家居、烹饪和职场的不同小红书封面风格](docs/images/hero.png)
 
-## 随技能分发的真实图库
+**5,733 张参考图** · **12 套可编辑模板** · **3:4 / 4:3 封面适配**
 
-以下为本地校验于 **2026-12-08（Asia/Shanghai）** 的快照；机器统计、采集时间范围和数据口径见 [data/collections.json](data/collections.json)。
+图库与文字模板可在本地使用；人物、摄影和界面海报由 Agent 的图像生成或编辑工具完成。参考图数量包含历史版本，详情见[图库口径](data/README.md)。
 
-| 集合 | 当前记录 | 独立笔记 | 不同当前主图 |
-|---|---:|---:|---:|
-| 通用库 `general`，32 个领域 | 1,569 | 1,569 | 1,569 |
-| AI 库 `ai` | 3,930 | 3,930 | 3,929 |
-| 合计，笔记与图片跨库去重 | **5,499** | **5,485** | **5,490** |
+## 同样做封面，每个行业都该有自己的表达
 
-记录按 collection 保存，跨库同一笔记或相同图片字节会分别去重。完整图片库存为 **5,733 张、148,808,620 字节**，其中包含历史图片；历史库存不计入当前推荐案例。
+知识分享要把问题说清楚，生活经验要先说出用户的困惑。墨芽围绕小红书信息流中的第一眼，安排标题、人物、标注和画面。
 
-全部图片随仓库和完整 Release 包分发，安装后可离线查询和查看。AI 当前记录的采集时可见点赞均不少于 1,000；通用库覆盖广泛，其中已知点赞的记录为 1,568 条，最低为 2，不能整体称为千赞案例。互动数字是历史可见快照，保留来源口径，不是实时数据或官方全站排名。
+![GitHub教程、AI工具选择、小红书起号三种大字人物封面演示](docs/images/cover-styles-01.jpg)
 
-[27 条人工视觉分析](references/moya-visual-evidence.json)与全库元数据统计分开：这些样本采用目的性选样，当前已按 noteId 和主图 SHA-256 与 catalog 精确核对，27 条全部有效。它们支持构图讨论，不能代表全库都完成了逐图分析，也不能证明某种设计导致高赞。
+**科技教程 / AI 工具 / 自媒体**：黑黄大字、人物抠图、卡片与圈画，把“这条内容解决什么问题”直接放到封面上。
 
-## 安装与调用
+![家居收纳的痛点提问、做饭教程的步骤拆解、职场分享的手绘笔记封面演示](docs/images/cover-styles-02.jpg)
 
-将完整仓库放入 Agent 的技能目录。Codex 默认目录示例：
+**家居收纳 / 做饭教程 / 职场分享**：痛点提问、三步结构、手绘笔记，用不同的标题与信息组织方式呈现内容。
 
-~~~sh
-git clone https://github.com/Fangx-AI/video-cover-studio.git "$HOME/.codex/skills/video-cover-studio"
-~~~
+以上为本仓库实际制作的公开演示，使用宿主图像工具生成。人物为虚构成人，GitHub 面板为结构示意；演示不代表客户案例或发布效果。[查看原图、完整提示词与制作说明 →](docs/SHOWCASE.md)
 
-也可下载[完整 Release 包](https://github.com/Fangx-AI/video-cover-studio/releases)，解压到技能目录。请保留 `data/`、`assets/`、`scripts/` 和 `references/`；只复制 `SKILL.md` 会缺少图库和模板。其他支持 `SKILL.md` 的 Agent 按其目录约定安装。
+## 喜欢这一版，就沿着这一版继续改
 
-安装后在新会话中调用：
+你可以直接说：**“人稍微美化一点点，再给我 3:4 和 4:3 的。”**
 
-~~~text
-用 $video-cover-studio，根据这个视频做小红书封面。
-先查相关案例并看3–5张实际图片，提炼视频能兑现的标题，
-给我两三个构图不同的方案，再沿选定方案制作。
-~~~
+![同一位虚构人物的轻微美化前后局部对照：保留五官与自然肤质](docs/images/portrait-retouch.jpg)
 
-已有认可图时可直接说：
+**人物轻微美化**：减轻局部瑕疵和疲惫感，检查身份、眼镜、发型与表情，保留自然肤质。修改后仍需目视验收。
 
-~~~text
-这张封面已经选好了，只把人物稍微美化一点点。
-保留身份、五官、文字和排版，再补一张4:3横版。
-~~~
+![同一张GitHub封面的3:4竖版与4:3横版，各自重新安排标题、人物和界面位置](docs/images/ratio-adaptation.jpg)
 
-## 查询图库与制作参考画廊
+**横竖版分别构图**：同一标题、同一人物，重新安排信息位置。演示成品实际为 **1086×1448（3:4）** 和 **1448×1086（4:3）**。
 
-需要 Python 3.10+，仅使用标准库。以下命令在技能根目录运行：
+## 好内容，也值得好排版
 
-~~~sh
-python scripts/moya_library.py stats
+用文字模板做读书笔记、咖啡记录、专注计划等图文封面。标题、正文、颜色、字体类别和版式均可编辑。
 
-python scripts/moya_library.py search --query "GitHub" --collection ai --min-likes 1000 --limit 12 --order relevance
+![墨芽原生咖啡记录、读书笔记、专注计划模板的实际渲染成品](docs/images/template-gallery.png)
 
-python scripts/moya_library.py search --query "咖啡" --collection general --category "咖啡探店" --limit 8 --order likes
+内置 **12 套模板、51 个默认页面**，原生输出 **1080×1440 的 SVG / HTML**。HTML 可在浏览器下载 PNG；安装 `sharp` 后也可从命令行导出。上图是模板引擎的实际 PNG 输出。[查看模板与编辑方法 →](docs/USAGE.md#使用可编辑文字模板)
 
-python scripts/moya_library.py gallery --query "AI 教程" --collection ai --limit 6 --output "/path/task/references.html"
+## 先看相关案例，再决定怎么设计
 
-python scripts/moya_library.py verify --hashes
-~~~
+墨芽带着原项目的真实图库、来源索引与设计方法一起工作。新封面先按主题查找案例，实际打开相关图片，观察标题、读图顺序、人物与界面的位置，再为你的内容重新设计。
 
-`search` 和 `gallery` 支持 `--query`、`--collection ai|general|all`、`--category`、`--min-likes`、`--limit` 和 `--order relevance|likes`。查询先考虑主题覆盖，再按相关性或历史点赞排列，并对同笔记、同图片去重；这是关键词匹配，不是图像语义搜索。
+![墨芽本地图库中不同主题的真实第三方封面参考，含原帖来源索引](docs/images/reference-library.jpg)
 
-建议先用具体工具名或主题检索。多个关键词允许部分命中；例如“GitHub 下载”也可能出现只含“下载”的结果，需要根据匹配依据筛选，不能直接当作同题案例。
+这张展示的是**第三方参考材料**。上面的六个行业示例与这些参考图分别标注来源。
 
-打开生成的 HTML 可并排看实际图片、作者、原帖和匹配理由。画廊引用安装目录中的本地图片，移动图库后可重新生成。输出 HTML 必须使用新路径。`verify --hashes` 检查当前引用与完整库存的文件、尺寸和真实 SHA-256。
-
-检索出结果后仍须看图：工具 logo、真实界面截图、物理显示器照片和示例拼贴承担不同证据，不能只根据标题或点赞选构图。
-
-## 使用可编辑文字模板
-
-需要 Node.js。默认仅用内置模块即可输出 SVG 与 HTML，不需要生图 API：
-
-~~~sh
-node scripts/moya_templates.mjs list
-node scripts/moya_templates.mjs validate
-node scripts/moya_templates.mjs render --template coffee-log --input "/path/page.json" --output-dir "/path/task/coffee-cover"
-~~~
-
-`page.json` 示例，字段可按需省略，未提供的值沿用模板：
-
-~~~json
-{
-  "page": {
-    "title": "一杯咖啡，先记这三点",
-    "content": "信息：名称与制作方式。\n口味：自己的真实感受。\n下次：想调整的一处。",
-    "kicker": "我的咖啡日记",
-    "layout": "coffee"
-  },
-  "theme": {
-    "paper": "#FBF8F2",
-    "ink": "#43332C",
-    "accent": "#735246",
-    "muted": "#8B766C",
-    "soft": "#ECE2D7",
-    "line": "#D8C8B9",
-    "font": "serif",
-    "label": "咖啡记录 / COFFEE LOG",
-    "footer": "我的咖啡记录",
-    "editorialLabel": "日\n常\n笔\n记",
-    "splitLabel": "搭配\n笔记",
-    "plannerLabel": "按自己的节奏完成"
-  }
-}
-~~~
-
-`page` 修改选定页面，也可用 `pages: [{...}, {...}]` 分别修改各页。`--page 2` 选择第 2 页；`--all` 导出整套默认页面。输出目录必须新建或为空，文字放不下时会报错，需缩短内容、拆页或换版式。
-
-默认输出 `page-01.svg` 和 `page-01.html`。在浏览器打开 HTML，点击按钮可下载 **1080×1440 PNG**；只生成 HTML 不等于已经导出 PNG。已安装 `sharp` 时可直接加 `--png`：
-
-~~~sh
-node scripts/moya_templates.mjs render --template coffee-log --input "/path/page.json" --output-dir "/path/task/coffee-pages" --all --png
-~~~
-
-中文显示取决于实际字体与渲染环境，成品仍需检查文字与构图。`footer`、`editorialLabel`、`splitLabel`、`plannerLabel` 是本次技能迁移新增的可编辑装饰文字，默认保留墨芽原值。
-
-这 12 套模板原生为 **3:4、1080×1440、纯文字排版，没有照片槽位**。51 页是默认总页数；旧“30 个选题 × 2 个预设”不计作 60 套模板。人物、界面或作品海报，以及 4:3 等其他比例，使用宿主图像工具独立排版；不能将模板拉伸成横版。
-
-## 视频素材与成品检查
-
-[scripts/cover_media.py](scripts/cover_media.py) 提供视频探测、抽样联系表、高清帧提取及图片比例检查，需要 FFmpeg / FFprobe：
-
-~~~sh
-python scripts/cover_media.py --help
-python scripts/cover_media.py probe --input "/path/video.mp4"
-python scripts/cover_media.py check --image "/path/task/portrait.png" --ratio 3:4
-python scripts/cover_media.py check --image "/path/task/landscape.png" --ratio 4:3
-~~~
-
-抽帧与程序位置参数见各子命令 `--help`。已有合格竖版时保留它，为缺失比例重新排版。验收读取真实文件尺寸，并目视检查标题逐字准确、人物身份、手势、界面真实性和小图可读性；文件名或提示词写了比例不等于成品符合。
-
-## 验证与重建
-
-本次迁移的文件完整性、独立任务演练及工具验证记录见 [v0.2.0验证说明](references/validation.md)。
-
-~~~sh
-python -m unittest discover -s scripts -p 'test_*.py' -v
-node --test scripts/test_moya_templates.mjs
-~~~
-
-媒体测试需要 FFmpeg / FFprobe；可用 `FFMPEG`、`FFPROBE` 环境变量指定位置。工具缺失导致的跳过不能算执行通过。测试覆盖本地检索、去重、素材校验、输出保护、模板排版及媒体辅助功能，实际封面仍需视觉验收。
-
-[scripts/build_moya_corpus.py](scripts/build_moya_corpus.py) 供持有原始墨芽源资料的用户重建图库；日常查询与设计直接使用随仓库提供的完整数据即可。重建参数见脚本 `--help`。
-
-## 设计资料与授权
-
-| 入口 | 内容 |
+| 随技能提供 | 能怎么用 |
 |---|---|
-| [SKILL.md](SKILL.md) | Agent 的执行入口与完整流程 |
-| [墨芽设计能力手册](references/moya-design-playbook.md) | 内容、人群、逐图观察、方案选择与两路制作 |
-| [12 套布局参数](references/moya-layout-recipes.json) | 原模板 ID、结构、适用场景、可编辑字段与限制 |
-| [27 条视觉证据](references/moya-visual-evidence.json) | 既有人工观察、noteId、主图 SHA 与当前案例映射 |
-| [全量标题结构画像](references/moya-title-patterns.json) | 5,485篇独立笔记的六类可见文字结构、统计口径和真实例子 |
-| [提示词模板](references/prompt-templates.md) | 新封面、人物轻微美化和比例适配 |
-| [文案与来源规则](references/copy-and-evidence.md) | 平台标题、简介、参考证据和界面真实性 |
-| [图库统计](data/collections.json) | 当前记录、笔记、图片与历史库存的独立口径 |
+| **5,733 张图片库存**，含历史版本 | 安装完整包后离线检索与看图；当前去重主图为 5,490 张 |
+| **AI 集合 3,930 条记录** | 采集时可见点赞均 ≥1,000，帮助选择相关参考 |
+| **通用集合 1,569 条记录，32 个领域** | 查找生活、美食、家居等不同主题，包含低赞记录 |
+| **5,485 篇独立笔记的标题词面统计** | 查看问题、人群、清单等结构及真实例子 |
+| **27 条已有人工视觉观察** | 理解具体案例的构图判断，继续逐图验证 |
 
-原创技能说明、代码与脚本按 [LICENSE](LICENSE) 使用；第三方封面、照片、截图、字体和商标保留各自权利，详见 [NOTICE](NOTICE)。素材随库提供用于参考分析，不因此获得把原封面作为原创作品发布的授权。设计应借鉴结构，使用用户自有或获授权的主体素材。
+点赞为历史采集快照，不能据此判断设计带来的点击提升。全库未逐图分析，也未用于训练独立模型。[数据口径](data/collections.json) · [参考图来源](docs/reference-showcase.md) · [墨芽设计方法](references/moya-design-playbook.md)
 
-本次任务的私人视频、聊天文件和人物原图不在公开包中。封面创作不自动授权平台发帖或账号操作。
+## 开始制作
+
+### 1. 安装完整 Skill
+
+在终端运行，将完整仓库安装到 Codex 技能目录：
+
+```sh
+git clone https://github.com/Fangx-AI/video-cover-studio.git "$HOME/.codex/skills/video-cover-studio"
+```
+
+或者[下载完整安装包](https://github.com/Fangx-AI/video-cover-studio/releases/latest)。支持 `SKILL.md` 的其他 Agent 按各自的目录约定安装。请保留图库和模板等文件，完整参考图片约 149 MB，另需代码及 Git 存储空间。
+
+### 2. 把内容交给 Agent
+
+安装后，在新会话里附上文稿、提纲或视频素材，复制这段话：
+
+```text
+用 $video-cover-studio 把这篇知识或经验分享做成小红书 3:4 封面。
+先提炼内容能兑现的一个观看理由，检索并查看 3–5 张相关案例，
+给我两三个构图不同的方案，再沿选定方案制作 PNG 或 JPG 图片。
+最后交付图片文件，并检查中文、人物和实际比例。
+```
+
+已有喜欢的封面时：
+
+```text
+继续用这张图，只把人物稍微美化一点点。
+保留身份、文字和风格，再重新排一张 4:3 横版。
+```
+
+按需使用工具：查图库用 **Python 3.10+**；排文字模板用 **Node.js**；从视频抽帧时用 **FFmpeg / FFprobe**。人物与摄影封面需要 Agent 可用的图像工具。[命令、输入示例与验收方法 →](docs/USAGE.md)
+
+## 常见问题
+
+### 墨芽封面工作室是什么？
+
+墨芽封面工作室（MOYA Video Cover Studio）是一个给 AI Agent 使用的封面制作 Skill，安装标识为 `video-cover-studio`。它将内容提炼、真实案例检索、封面设计、可编辑模板和已有图修改串成一个工作流程。
+
+### 适合哪些平台？
+
+可用于小红书、抖音、视频号、B 站等平台的封面设计。制作时按具体发布位置确认尺寸与安全区域；本仓库演示了 3:4 竖版和 4:3 横版，不把一种比例当作所有平台的固定要求。
+
+### 图库和模板需要生图 API 密钥吗？
+
+不需要。它们在本地运行。人物、摄影与界面海报的图像能力、费用和可用性取决于宿主 Agent 提供的工具；本 Skill 不包含独立的生图服务。
+
+### 5,733 张图都是墨芽生成的吗？
+
+它们是随库分发的第三方参考图片库存，包含历史版本。当前集合有 5,499 条记录、跨库去重后 5,485 篇笔记及 5,490 张主图。原创演示成品单独放在[作品集](docs/SHOWCASE.md)中。
+
+### 模板也支持照片和 4:3 吗？
+
+12 套原生模板是 3:4 的文字排版，没有照片槽位。人物、摄影、界面海报和 4:3 横版使用宿主图像工具另行排版。默认导出 SVG / HTML，PNG 的两种导出方法见[使用文档](docs/USAGE.md#使用可编辑文字模板)。
+
+### 能保证做出爆款吗？
+
+不能保证。墨芽帮助你把观看理由、文字层级和画面做清楚，并完成可用的成品文件。点击与传播还取决于选题、内容、账号和分发，需要用实际发布数据验证。
+
+## 文档与授权
+
+[完整工具用法](docs/USAGE.md) · [Agent 执行入口](SKILL.md) · [设计手册](references/moya-design-playbook.md) · [验证记录](references/validation.md) · [SEO / GEO 维护说明](docs/seo-geo-notes.md)
+
+原创技能说明、代码与模板引擎按 [MIT License](LICENSE) 使用。第三方封面、字体、照片及商标保留各自权利，参见 [NOTICE](NOTICE)；参考图随库提供不等于可以当作自己的原创作品发布。
+
+由 [Fangx-AI](https://github.com/Fangx-AI) 维护。欢迎用 [Issues](https://github.com/Fangx-AI/video-cover-studio/issues) 分享使用反馈与成品建议。

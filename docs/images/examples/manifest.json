@@ -1,0 +1,61 @@
+{
+  "note": "Original public demos made with host image tools. Fictional people and schematic interfaces.",
+  "images": [
+    {
+      "file": "examples/career-notes.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 3095397,
+      "sha256": "f656807881623eb18f36f314cf80c7049e964b9e0a8258e7fb315d53ad5970df"
+    },
+    {
+      "file": "examples/github-landscape.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1669563,
+      "sha256": "cf0f95ff4f48c940424a07bbb54e7ce5f58ee5b00718571d035845097595b79b"
+    },
+    {
+      "file": "examples/github-portrait-original.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 1623994,
+      "sha256": "3f08ebbb5869a2aae472853b5902a082377a6c799186821f54df03896e4f5398"
+    },
+    {
+      "file": "examples/github-portrait-retouched.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 1700048,
+      "sha256": "1d43c98d6408d70899630c82fdfbb9fcaa4133a4b020d4fec23a509e032aed43"
+    },
+    {
+      "file": "examples/xhs-ai-tools.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 1620314,
+      "sha256": "bccc571fdb0df91b23fe3871c68a3fe8d7e3c5991ce0528a605053ab977bf717"
+    },
+    {
+      "file": "examples/xhs-cooking-tips.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2171533,
+      "sha256": "625f3e0dedbb32999f3657343eaa52e887bad1bc54e7bafb8d2950bdc6822316"
+    },
+    {
+      "file": "examples/xhs-creator.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 1678983,
+      "sha256": "5b554f9b81faccc883cc84d898758fab39c7f675f95526299ba7d9f744c842f2"
+    },
+    {
+      "file": "examples/xhs-home-tips.png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2292707,
+      "sha256": "5d906b17313ffee7c34f28c5108effc42bffe09ff3f864237af440be2138f838"
+    }
+  ]
+}
