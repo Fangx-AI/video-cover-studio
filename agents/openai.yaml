@@ -1,4 +1,4 @@
 interface:
-  display_name: "视频封面工作室"
-  short_description: "从视频提炼封面标题，保留人物身份，适配横竖版并核验实际尺寸"
-  default_prompt: "用 $video-cover-studio 根据视频或已有封面制作、轻微美化并交付所需横竖版。"
+  display_name: "墨芽封面工作室"
+  short_description: "检索墨芽真实封面案例，提取构图与标题，再用模板或图像工具制作成品"
+  default_prompt: "用 $video-cover-studio 先从墨芽案例库找相关高赞封面，查看并提取结构，再制作适合我内容的封面。"

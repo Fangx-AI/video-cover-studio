@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "source": {
+    "catalog": "data/catalog.jsonl",
+    "catalog_sha256": "0a455cf17fa57963456b94f6028fac429c5007a1fde7d5f079977035f22bbe0f",
+    "raw_current_records": 5499,
+    "unique_notes": 5485,
+    "capture_range_utc": {
+      "first": "2026-10-04T13:50:16.041000+00:00",
+      "last": "2026-10-13T08:44:47.695000+00:00"
+    }
+  },
+  "method": {
+    "program": "scripts/profile_moya_titles.py",
+    "input": "Current catalog title metadata only; images are not opened.",
+    "deduplication": "One row per note_id, latest captured_at after UTC conversion. Ties select the lexicographically greatest tuple (case id, sha256, title). Missing timestamps sort first; timezone-free timestamps are treated as UTC.",
+    "title_length": "Python len(title): Unicode code points, including punctuation, each Latin letter, and each code point in emoji sequences.",
+    "likes": "Non-negative integer likes from the selected captured snapshot only; unknown values excluded from numerical distributions.",
+    "percentiles": "Linear interpolation at (n-1)*p over sorted observed values.",
+    "labels_are_nonexclusive": true,
+    "example_selection": "Up to five highest known captured-like counts per matched label, then case id ascending; unknown likes last. No note repeats within a label.",
+    "interpretation": "Descriptive metadata frequencies and grouped historical medians only. They do not estimate causality, platform-wide representativeness, or viral success rates. Result wording is recognized as text, without checking whether its promise is true."
+  },
+  "title_length_codepoints": {
+    "count": 5485,
+    "min": 1,
+    "max": 52,
+    "mean": 18.736,
+    "median": 19,
+    "p10": 12.0,
+    "p25": 16.0,
+    "p75": 22.0,
+    "p90": 24.0,
+    "p95": 26.0,
+    "histogram": [
+      {
+        "range": "0-9",
+        "count": 223
+      },
+      {
+        "range": "10-19",
+        "count": 2556
+      },
+      {
+        "range": "20-29",
+        "count": 2668
+      },
+      {
+        "range": "30-39",
+        "count": 37
+      },
+      {
+        "range": "40-59",
+        "count": 1
+      },
+      {
+        "range": "60+",
+        "count": 0
+      }
+    ]
+  },
+  "historical_likes": {
+    "known_count": 5484,
+    "unknown_count": 1,
+    "count": 5484,
+    "min": 2,
+    "max": 631000,
+    "mean": 15055.1528,
+    "median": 3236.5,
+    "p10": 1161.0,
+    "p25": 1648.75,
+    "p75": 9349.25,
+    "p90": 30700.0,
+    "p95": 65000.0,
+    "histogram": [
+      {
+        "range": "0-99",
+        "count": 18
+      },
+      {
+        "range": "100-999",
+        "count": 192
+      },
+      {
+        "range": "1000-9999",
+        "count": 3956
+      },
+      {
+        "range": "10000-99999",
+        "count": 1138
+      },
+      {
+        "range": "100000+",
+        "count": 180
+      }
+    ]
+  },
+  "selected_collection_counts": {
+    "ai": 3930,
+    "general": 1555
+  },
+  "category_counts": {
+    "AI": 3930,
+    "习惯养成": 37,
+    "亲子陪伴": 39,
+    "便当备餐": 44,
+    "兴趣入门": 48,
+    "咖啡探店": 57,
+    "品牌故事": 40,
+    "城市漫步": 57,
+    "好物分享": 36,
+    "学习方法": 38,
+    "宠物日常": 46,
+    "家居收纳": 64,
+    "情绪记录": 38,
+    "户外徒步": 39,
+    "手工创作": 30,
+    "护肤": 58,
+    "摄影技巧": 41,
+    "效率工具": 23,
+    "数码体验": 54,
+    "旅行攻略": 98,
+    "校园生活": 35,
+    "活动策划": 40,
+    "独居生活": 36,
+    "生活记录": 64,
+    "电商种草": 40,
+    "穿搭": 61,
+    "美妆": 60,
+    "美食分享": 55,
+    "职场成长": 101,
+    "节日灵感": 40,
+    "装修": 39,
+    "读书笔记": 55,
+    "运动健身": 42
+  },
+  "patterns": [
+    {
+      "id": "question",
+      "label": "疑问",
+      "pattern": "[?？]|怎么|为什么|如何|到底",
+      "meaning": "Visible question marks or the listed question words.",
+      "count": 777,
+      "share": 0.14165907,
+      "percentage": 14.1659,
+      "known_likes_count": 777,
+      "unknown_likes_count": 0,
+      "historical_likes_median": 3046,
+      "examples": [
+        {
+          "case_id": "general:6aa7d35a000000002803790f",
+          "note_id": "6aa7d35a000000002803790f",
+          "title": "手掌找光详测！15s教你如何找到绝美光线！",
+          "likes": 556000,
+          "source_url": "https://www.xiaohongshu.com/explore/6aa7d35a000000002803790f",
+          "captured_at": "2026-10-04T14:55:44.005Z",
+          "matched_text": [
+            "如何"
+          ]
+        },
+        {
+          "case_id": "ai:6a262fdb0000000021023dd4",
+          "note_id": "6a262fdb0000000021023dd4",
+          "title": "AI盗脸风波后，我竟提前赛博永生了？！",
+          "likes": 447000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a262fdb0000000021023dd4",
+          "captured_at": "2026-10-04T15:29:20.649Z",
+          "matched_text": [
+            "？"
+          ]
+        },
+        {
+          "case_id": "general:6a672db3000000001102d40c",
+          "note_id": "6a672db3000000001102d40c",
+          "title": "怎么会有人喜欢看这种巨大猫啊...",
+          "likes": 391000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a672db3000000001102d40c",
+          "captured_at": "2026-10-04T14:56:26.233Z",
+          "matched_text": [
+            "怎么"
+          ]
+        },
+        {
+          "case_id": "general:6900a1c20000000003022f1d",
+          "note_id": "6900a1c20000000003022f1d",
+          "title": "小斗：又怎么了我的大小姐",
+          "likes": 323000,
+          "source_url": "https://www.xiaohongshu.com/explore/6900a1c20000000003022f1d",
+          "captured_at": "2026-10-04T14:56:26.233Z",
+          "matched_text": [
+            "怎么"
+          ]
+        },
+        {
+          "case_id": "general:6a0c24b30000000006036f39",
+          "note_id": "6a0c24b30000000006036f39",
+          "title": "为什么这么多人请假",
+          "likes": 320000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a0c24b30000000006036f39",
+          "captured_at": "2026-10-04T14:57:54.134Z",
+          "matched_text": [
+            "为什么"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audience",
+      "label": "人群",
+      "pattern": "小白|新手|零基础|普通人",
+      "meaning": "The listed audience phrases, without inferring the author's actual audience.",
+      "count": 191,
+      "share": 0.03482224,
+      "percentage": 3.4822,
+      "known_likes_count": 191,
+      "unknown_likes_count": 0,
+      "historical_likes_median": 3687,
+      "examples": [
+        {
+          "case_id": "general:6a1867b8000000003701d052",
+          "note_id": "6a1867b8000000003701d052",
+          "title": "普通人化妆最重要的一步、普通人化妆最重要的一步",
+          "likes": 577000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a1867b8000000003701d052",
+          "captured_at": "2026-10-04T14:40:02.426Z",
+          "matched_text": [
+            "普通人"
+          ]
+        },
+        {
+          "case_id": "general:69a69177000000000e03f29d",
+          "note_id": "69a69177000000000e03f29d",
+          "title": "新手vs高手!不同腮红叠涂思路",
+          "likes": 306000,
+          "source_url": "https://www.xiaohongshu.com/explore/69a69177000000000e03f29d",
+          "captured_at": "2026-10-04T14:40:02.426Z",
+          "matched_text": [
+            "新手"
+          ]
+        },
+        {
+          "case_id": "general:6a7418b0000000002c003641",
+          "note_id": "6a7418b0000000002c003641",
+          "title": "居家新手背部训练 ⚡大家练起来💪",
+          "likes": 237000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a7418b0000000002c003641",
+          "captured_at": "2026-10-04T14:54:13.700Z",
+          "matched_text": [
+            "新手"
+          ]
+        },
+        {
+          "case_id": "general:6a7a9a8d00000000250055f2",
+          "note_id": "6a7a9a8d00000000250055f2",
+          "title": "盘点普通人也能买得起的世界级日用产品",
+          "likes": 152000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a7a9a8d00000000250055f2",
+          "captured_at": "2026-10-04T15:00:00.512Z",
+          "matched_text": [
+            "普通人"
+          ]
+        },
+        {
+          "case_id": "ai:6a32a61f000000001702e9ea",
+          "note_id": "6a32a61f000000001702e9ea",
+          "title": "howto | AI做PPT零基础终极教程！",
+          "likes": 139000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a32a61f000000001702e9ea",
+          "captured_at": "2026-10-04T15:30:36.617Z",
+          "matched_text": [
+            "零基础"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numeric_surface",
+      "label": "数字表面",
+      "pattern": "\\d|[零〇一二两三四五六七八九十百千万亿]+\\s*(?=(?:分钟|小时|秒|天|周|月|年|个|种|条|步|招|项|点|件|套|张|页|本|次))",
+      "meaning": "Unicode decimal digits, or Chinese numerals before an explicit quantity/time unit. Version numbers and durations count here; they are not interpreted as steps.",
+      "count": 2064,
+      "share": 0.376299,
+      "percentage": 37.6299,
+      "known_likes_count": 2064,
+      "unknown_likes_count": 0,
+      "historical_likes_median": 3172.5,
+      "examples": [
+        {
+          "case_id": "general:6a1867b8000000003701d052",
+          "note_id": "6a1867b8000000003701d052",
+          "title": "普通人化妆最重要的一步、普通人化妆最重要的一步",
+          "likes": 577000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a1867b8000000003701d052",
+          "captured_at": "2026-10-04T14:40:02.426Z",
+          "matched_text": [
+            "一"
+          ]
+        },
+        {
+          "case_id": "general:6aa7d35a000000002803790f",
+          "note_id": "6aa7d35a000000002803790f",
+          "title": "手掌找光详测！15s教你如何找到绝美光线！",
+          "likes": 556000,
+          "source_url": "https://www.xiaohongshu.com/explore/6aa7d35a000000002803790f",
+          "captured_at": "2026-10-04T14:55:44.005Z",
+          "matched_text": [
+            "1",
+            "5"
+          ]
+        },
+        {
+          "case_id": "general:68f89d9a0000000007035439",
+          "note_id": "68f89d9a0000000007035439",
+          "title": "只需3种食材，解锁下饭硬菜，快手香迷糊",
+          "likes": 527000,
+          "source_url": "https://www.xiaohongshu.com/explore/68f89d9a0000000007035439",
+          "captured_at": "2026-10-04T14:49:23.195Z",
+          "matched_text": [
+            "3"
+          ]
+        },
+        {
+          "case_id": "ai:67ac226c000000002901dc23",
+          "note_id": "67ac226c000000002901dc23",
+          "title": "Deepseek十个王炸组合第一期！",
+          "likes": 520000,
+          "source_url": "https://www.xiaohongshu.com/explore/67ac226c000000002901dc23",
+          "captured_at": "2026-10-04T15:48:45.352Z",
+          "matched_text": [
+            "十"
+          ]
+        },
+        {
+          "case_id": "general:6a8270b700000000250075a4",
+          "note_id": "6a8270b700000000250075a4",
+          "title": "养到古灵精怪咪了！可爱度10000000%",
+          "likes": 422000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a8270b700000000250075a4",
+          "captured_at": "2026-10-04T14:56:26.233Z",
+          "matched_text": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "list_surface",
+      "label": "清单",
+      "pattern": "(?:\\d+(?:[.．]\\d+)?|[零〇一二两三四五六七八九十百千万亿]+)\\s*(?:个|种|条|步|招|项|点|件|套|张|页|本)",
+      "meaning": "A numeral followed by one of the listed count/list units. This surface match does not verify that the underlying post actually provides that many items.",
+      "count": 809,
+      "share": 0.14749316,
+      "percentage": 14.7493,
+      "known_likes_count": 809,
+      "unknown_likes_count": 0,
+      "historical_likes_median": 3266,
+      "examples": [
+        {
+          "case_id": "general:6a1867b8000000003701d052",
+          "note_id": "6a1867b8000000003701d052",
+          "title": "普通人化妆最重要的一步、普通人化妆最重要的一步",
+          "likes": 577000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a1867b8000000003701d052",
+          "captured_at": "2026-10-04T14:40:02.426Z",
+          "matched_text": [
+            "一步"
+          ]
+        },
+        {
+          "case_id": "general:68f89d9a0000000007035439",
+          "note_id": "68f89d9a0000000007035439",
+          "title": "只需3种食材，解锁下饭硬菜，快手香迷糊",
+          "likes": 527000,
+          "source_url": "https://www.xiaohongshu.com/explore/68f89d9a0000000007035439",
+          "captured_at": "2026-10-04T14:49:23.195Z",
+          "matched_text": [
+            "3种"
+          ]
+        },
+        {
+          "case_id": "ai:67ac226c000000002901dc23",
+          "note_id": "67ac226c000000002901dc23",
+          "title": "Deepseek十个王炸组合第一期！",
+          "likes": 520000,
+          "source_url": "https://www.xiaohongshu.com/explore/67ac226c000000002901dc23",
+          "captured_at": "2026-10-04T15:48:45.352Z",
+          "matched_text": [
+            "十个"
+          ]
+        },
+        {
+          "case_id": "general:69d787ef000000002301347a",
+          "note_id": "69d787ef000000002301347a",
+          "title": "五个小习惯，坚持一段时间就能让你蜕变！",
+          "likes": 230000,
+          "source_url": "https://www.xiaohongshu.com/explore/69d787ef000000002301347a",
+          "captured_at": "2026-10-04T15:02:12.707Z",
+          "matched_text": [
+            "五个"
+          ]
+        },
+        {
+          "case_id": "general:6ab51903000000000100a363",
+          "note_id": "6ab51903000000000100a363",
+          "title": "三个鸡蛋一碗饭，还能好吃上天不成？",
+          "likes": 207000,
+          "source_url": "https://www.xiaohongshu.com/explore/6ab51903000000000100a363",
+          "captured_at": "2026-10-04T14:49:23.195Z",
+          "matched_text": [
+            "三个"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "result_wording",
+      "label": "结果措辞",
+      "pattern": "看懂|学会|做出|生成|搭建|下载|做成|实现|搞定|掌握",
+      "meaning": "Presence of the listed outcome/action words only; the promise is not validated.",
+      "count": 470,
+      "share": 0.08568824,
+      "percentage": 8.5688,
+      "known_likes_count": 470,
+      "unknown_likes_count": 0,
+      "historical_likes_median": 2859.0,
+      "examples": [
+        {
+          "case_id": "general:6a538e43000000001c026e31",
+          "note_id": "6a538e43000000001c026e31",
+          "title": "职场里那些升职加薪的背后，你真的能看懂吗？",
+          "likes": 300000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a538e43000000001c026e31",
+          "captured_at": "2026-10-04T14:52:05.321Z",
+          "matched_text": [
+            "看懂"
+          ]
+        },
+        {
+          "case_id": "general:69c11000000000002103a8e7",
+          "note_id": "69c11000000000002103a8e7",
+          "title": "两周内你真的可以学会任何东西",
+          "likes": 215000,
+          "source_url": "https://www.xiaohongshu.com/explore/69c11000000000002103a8e7",
+          "captured_at": "2026-10-04T14:53:00.777Z",
+          "matched_text": [
+            "学会"
+          ]
+        },
+        {
+          "case_id": "general:6911b0ba0000000004013699",
+          "note_id": "6911b0ba0000000004013699",
+          "title": "16秒学会8个拍摄机位",
+          "likes": 199000,
+          "source_url": "https://www.xiaohongshu.com/explore/6911b0ba0000000004013699",
+          "captured_at": "2026-10-04T14:55:44.005Z",
+          "matched_text": [
+            "学会"
+          ]
+        },
+        {
+          "case_id": "general:68d271f4000000001202d4a1",
+          "note_id": "68d271f4000000001202d4a1",
+          "title": "当你学会逆向思维",
+          "likes": 188000,
+          "source_url": "https://www.xiaohongshu.com/explore/68d271f4000000001202d4a1",
+          "captured_at": "2026-10-04T14:52:05.321Z",
+          "matched_text": [
+            "学会"
+          ]
+        },
+        {
+          "case_id": "ai:6a080fda000000003502d325",
+          "note_id": "6a080fda000000003502d325",
+          "title": "40分钟学会Codex！“零基础”终级教程～",
+          "likes": 130000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a080fda000000003502d325",
+          "captured_at": "2026-10-04T15:38:46.255Z",
+          "matched_text": [
+            "学会"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contrast_turn",
+      "label": "对比转折",
+      "pattern": "却|原来|没想到|不如|别再|但是|反而|竟然|居然|其实",
+      "meaning": "Presence of the listed comparison/turn words, without semantic or causal inference.",
+      "count": 125,
+      "share": 0.02278943,
+      "percentage": 2.2789,
+      "known_likes_count": 125,
+      "unknown_likes_count": 0,
+      "historical_likes_median": 3209,
+      "examples": [
+        {
+          "case_id": "general:69326a80000000001e022270",
+          "note_id": "69326a80000000001e022270",
+          "title": "开拍之前没想到这么好笑……",
+          "likes": 343000,
+          "source_url": "https://www.xiaohongshu.com/explore/69326a80000000001e022270",
+          "captured_at": "2026-10-04T14:56:26.233Z",
+          "matched_text": [
+            "没想到"
+          ]
+        },
+        {
+          "case_id": "general:69d9f3d7000000002100708e",
+          "note_id": "69d9f3d7000000002100708e",
+          "title": "原来竖着收纳行李箱，容量直接翻一倍！",
+          "likes": 189000,
+          "source_url": "https://www.xiaohongshu.com/explore/69d9f3d7000000002100708e",
+          "captured_at": "2026-10-04T14:51:00.750Z",
+          "matched_text": [
+            "原来"
+          ]
+        },
+        {
+          "case_id": "general:68c15b6d000000001d00aa89",
+          "note_id": "68c15b6d000000001d00aa89",
+          "title": "万万没想到🤪换个思路搞收纳❗️全是信息差❗️",
+          "likes": 137000,
+          "source_url": "https://www.xiaohongshu.com/explore/68c15b6d000000001d00aa89",
+          "captured_at": "2026-10-04T14:51:00.750Z",
+          "matched_text": [
+            "没想到"
+          ]
+        },
+        {
+          "case_id": "general:6a6c6bef00000000320309f6",
+          "note_id": "6a6c6bef00000000320309f6",
+          "title": "自我感动式学习趁早停止！远不如高效复盘",
+          "likes": 125000,
+          "source_url": "https://www.xiaohongshu.com/explore/6a6c6bef00000000320309f6",
+          "captured_at": "2026-10-04T14:53:00.777Z",
+          "matched_text": [
+            "不如"
+          ]
+        },
+        {
+          "case_id": "general:680c5cdb000000001202fed0",
+          "note_id": "680c5cdb000000001202fed0",
+          "title": "原来我一直在撩人而不自知吗…",
+          "likes": 104000,
+          "source_url": "https://www.xiaohongshu.com/explore/680c5cdb000000001202fed0",
+          "captured_at": "2026-10-04T14:57:01.646Z",
+          "matched_text": [
+            "原来"
+          ]
+        }
+      ]
+    }
+  ]
+}

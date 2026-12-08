@@ -1,0 +1,1017 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "source": "墨芽项目 outputs/moya-prototype/src/templates.js 与 src/template-renderer.js",
+    "status": "12种实际实现的纯文字布局；每种映射一套原始封面模板",
+    "template_count": 12,
+    "default_pages_total": 51,
+    "not_templates": "旧30选题×2预设不计作60模板；51页不计作51布局"
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "ratio": "3:4",
+    "native_other_ratios": false,
+    "photo_slots": false
+  },
+  "shared_renderer": {
+    "rendering": "同一SVG renderer生成预览与导出；浏览器将SVG绘到Canvas后输出PNG",
+    "field_limits": {
+      "title_graphemes": 80,
+      "kicker_graphemes": 40,
+      "content_graphemes": 1200,
+      "content_items": 8
+    },
+    "item_parser": "换行分条；行首1–18字的标签：正文会拆成小标题与说明，否则编号为条目标题",
+    "text_fit": "字素近似宽度换行，每次减2px直到容纳；低于布局最小字号报错，禁止截字冒充成功",
+    "common_fixed_text": [
+      "墨芽 MOYA"
+    ],
+    "font_categories": {
+      "serif": [
+        "Noto Serif SC",
+        "Songti SC",
+        "SimSun",
+        "serif"
+      ],
+      "sans": [
+        "Noto Sans SC",
+        "Microsoft YaHei",
+        "PingFang SC",
+        "sans-serif"
+      ]
+    },
+    "safe_use": "输入上限不是封面推荐字数；精确字体和PNG显示仍须看实际渲染。"
+  },
+  "recipes": [
+    {
+      "id": "editorial",
+      "name": "日常刊物",
+      "original_template_id": "daily-space",
+      "original_template_name": "日常留白 · 温暖刊物",
+      "source_layout_id": "editorial",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "editorial",
+        "scrapbook",
+        "checklist",
+        "quote"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与大标题",
+          "右上竖向栏目签",
+          "编号短条目"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 785,
+          "height": 270,
+          "size": 92,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 500,
+          "width": 920
+        },
+        "arrangement": "纵向卡片，纸白与浅底交替；左侧24px强调色条",
+        "fixed_decorative_text": [
+          "日常笔记"
+        ]
+      },
+      "fit": [
+        "生活观察、日常记录",
+        "围绕一个主题的少量短条目"
+      ],
+      "avoid": [
+        "正文很长或标题需占满全宽",
+        "将固定侧签误当成可编辑字段",
+        "必须放人物、照片或界面"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FDFBF8",
+        "ink": "#351B25",
+        "accent": "#91263F",
+        "muted": "#78666D",
+        "soft": "#F2E7E9",
+        "line": "#DFCDD2",
+        "font": "serif",
+        "label": "日常留白 / DAILY NOTES",
+        "coverLayout": "editorial"
+      },
+      "skill_extension_fields": [
+        "theme.footer",
+        "theme.editorialLabel"
+      ]
+    },
+    {
+      "id": "route",
+      "name": "路线节点",
+      "original_template_id": "city-walk",
+      "original_template_name": "城市漫步 · 路线节点",
+      "source_layout_id": "route",
+      "source_page_count": 5,
+      "source_page_layouts": [
+        "route",
+        "route",
+        "checklist",
+        "editorial",
+        "quote"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "编号节点",
+          "每节点标签与说明"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 920,
+          "height": 250,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 475,
+          "width": 920
+        },
+        "arrangement": "左侧虚线路径与圆形编号，右侧上下排列内容；节点高度=755/条目数",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "旅行路线、过程回顾",
+        "顺序明确的节点、阶段或事件"
+      ],
+      "avoid": [
+        "把没有顺序的分类强接成路线",
+        "未经核实的地名、距离、营业信息",
+        "必须放地图或路线照片"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#F7FAF7",
+        "ink": "#253A35",
+        "accent": "#38695D",
+        "muted": "#657B70",
+        "soft": "#E8F0E9",
+        "line": "#CCDCD1",
+        "font": "sans",
+        "label": "城市漫步 / WALK JOURNAL",
+        "coverLayout": "route"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "recipe",
+      "name": "食谱卡片",
+      "original_template_id": "home-meal",
+      "original_template_name": "一人食记 · 食谱卡片",
+      "source_layout_id": "recipe",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "recipe",
+        "matrix",
+        "steps",
+        "scrapbook"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "带编号的材料/步骤卡片"
+        ],
+        "heading": {
+          "x": 83,
+          "y": 165,
+          "width": 914,
+          "height": 250,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 83,
+          "y": 470,
+          "width": 914
+        },
+        "arrangement": "大圆角浅色外底，内部纵排纸色编号卡片；22px间隔",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "材料、做法或准备事项",
+        "结构短而明确的说明卡"
+      ],
+      "avoid": [
+        "需要成品菜照片作主视觉",
+        "复杂食谱塞一页",
+        "把主题名误当食品功效依据"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FFFBF5",
+        "ink": "#51372C",
+        "accent": "#B14D36",
+        "muted": "#877060",
+        "soft": "#F8E9DC",
+        "line": "#E8CEBA",
+        "font": "sans",
+        "label": "一人食记 / HOME KITCHEN",
+        "coverLayout": "recipe"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "咖啡菜单",
+      "original_template_id": "coffee-log",
+      "original_template_name": "咖啡日记 · 菜单排版",
+      "source_layout_id": "coffee",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "coffee",
+        "brand",
+        "coffee",
+        "quote"
+      ],
+      "structure": {
+        "reading_order": [
+          "深色通栏标题",
+          "左标签与右说明"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 168,
+          "width": 920,
+          "height": 250,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 510,
+          "width": 920
+        },
+        "arrangement": "y100起360px强调色标题底；内容每行左320px标签、右498px正文，中间竖线",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "菜单、体验记录、短参数",
+        "每条具有标签与说明的内容"
+      ],
+      "avoid": [
+        "左侧标签很长",
+        "主体应是咖啡或产品照片",
+        "没有栏目结构的大段文字"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FBF8F2",
+        "ink": "#43332C",
+        "accent": "#735246",
+        "muted": "#8B766C",
+        "soft": "#ECE2D7",
+        "line": "#D8C8B9",
+        "font": "serif",
+        "label": "咖啡日记 / COFFEE LOG",
+        "coverLayout": "coffee"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "split",
+      "name": "分栏搭配",
+      "original_template_id": "wardrobe-notes",
+      "original_template_name": "衣橱练习 · 分栏搭配",
+      "source_layout_id": "split",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "split",
+        "matrix",
+        "split",
+        "editorial"
+      ],
+      "structure": {
+        "reading_order": [
+          "左上标题",
+          "右上圆形栏目签",
+          "左右配对卡片"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 660,
+          "height": 250,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 480,
+          "width": 920
+        },
+        "arrangement": "两列卡片，单列446px，列间28px；按条目顺序先左后右",
+        "fixed_decorative_text": [
+          "搭配笔记"
+        ]
+      },
+      "fit": [
+        "配对思路、不同方案与场景",
+        "相同维度的左右说明"
+      ],
+      "avoid": [
+        "标题很长且需整行宽度",
+        "拿纯文本卡片冒充前后照片对比",
+        "必须放两套服装照片"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FAF9F6",
+        "ink": "#303A47",
+        "accent": "#53677E",
+        "muted": "#727C87",
+        "soft": "#E7ECF1",
+        "line": "#CAD4DE",
+        "font": "sans",
+        "label": "衣橱练习 / WARDROBE EDIT",
+        "coverLayout": "split"
+      },
+      "skill_extension_fields": [
+        "theme.footer",
+        "theme.splitLabel"
+      ]
+    },
+    {
+      "id": "checklist",
+      "name": "整理清单",
+      "original_template_id": "small-reset",
+      "original_template_name": "整理一点 · 可勾选清单",
+      "source_layout_id": "checklist",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "checklist",
+        "matrix",
+        "steps",
+        "scrapbook"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "右上勾选图形",
+          "可勾选条目"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 775,
+          "height": 250,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 485,
+          "width": 920
+        },
+        "arrangement": "纵向边框卡片，每条左侧小勾选框，右侧标签与正文",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "下载前检查、准备清单",
+        "操作条件与注意事项"
+      ],
+      "avoid": [
+        "没有可检查动作的空泛口号",
+        "把装饰勾选框当真实完成记录",
+        "一页塞入超过8条"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FBFCF7",
+        "ink": "#3D432B",
+        "accent": "#78834D",
+        "muted": "#7B816E",
+        "soft": "#EDF0DF",
+        "line": "#D7DEBF",
+        "font": "sans",
+        "label": "整理一点 / SMALL RESET",
+        "coverLayout": "checklist"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "planner",
+      "name": "学习计划",
+      "original_template_id": "focus-session",
+      "original_template_name": "学习小计划 · 留白日程",
+      "source_layout_id": "planner",
+      "source_page_count": 5,
+      "source_page_layouts": [
+        "planner",
+        "checklist",
+        "steps",
+        "editorial",
+        "planner"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "计划横条",
+          "带编号网格卡片"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 920,
+          "height": 225,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 475,
+          "width": 920
+        },
+        "arrangement": "1条时单列，其余2列；按行从左到右；内容区总高800px，间隔22px",
+        "fixed_decorative_text": [
+          "计划留白  /  按自己的节奏完成"
+        ]
+      },
+      "fit": [
+        "学习任务、阶段计划",
+        "目标/行动/回看的短计划卡"
+      ],
+      "avoid": [
+        "把计划写成已经完成的结果",
+        "很长的解释段落",
+        "不适合计划语境且无法修改固定横条"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#F7F9FC",
+        "ink": "#293850",
+        "accent": "#496793",
+        "muted": "#71809A",
+        "soft": "#E8EEF7",
+        "line": "#CCD8E9",
+        "font": "sans",
+        "label": "学习计划 / FOCUS NOTES",
+        "coverLayout": "planner"
+      },
+      "skill_extension_fields": [
+        "theme.footer",
+        "theme.plannerLabel"
+      ]
+    },
+    {
+      "id": "quote",
+      "name": "读书摘记",
+      "original_template_id": "reading-journal",
+      "original_template_name": "读书札记 · 大字摘记",
+      "source_layout_id": "quote",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "quote",
+        "editorial",
+        "split",
+        "scrapbook"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "大引号及第一条主句",
+          "下方补充条目"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 920,
+          "height": 195,
+          "size": 69,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 150,
+          "y": 505,
+          "width": 820
+        },
+        "arrangement": "第一条放大至55px起，单条最多680px高；多条时第一条365px高，其余在分隔线下小字排布",
+        "fixed_decorative_text": [
+          "「"
+        ]
+      },
+      "fit": [
+        "一个核心观点或准确摘录",
+        "主句重要、补充较少的读书笔记"
+      ],
+      "avoid": [
+        "没有出处的伪引语",
+        "所有条目同等重要的清单",
+        "将原文与个人理解混在同一引用"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FCF8F1",
+        "ink": "#463826",
+        "accent": "#927041",
+        "muted": "#89745C",
+        "soft": "#F0E7D7",
+        "line": "#DDCDB5",
+        "font": "serif",
+        "label": "读书札记 / READING JOURNAL",
+        "coverLayout": "quote"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "steps",
+      "name": "行动步骤",
+      "original_template_id": "movement-notes",
+      "original_template_name": "轻松行动 · 步骤笔记",
+      "source_layout_id": "steps",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "steps",
+        "checklist",
+        "route",
+        "quote"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "大号步骤编号",
+          "步骤名与说明"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 920,
+          "height": 250,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 470,
+          "width": 920
+        },
+        "arrangement": "纵向编号卡片，奇偶卡片横向错位35px；编号60px起；纸底与浅底交替",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "实际操作流程、准备到收尾",
+        "明确先后顺序的任务"
+      ],
+      "avoid": [
+        "顺序不重要的概念分类",
+        "把简述包装为未演示的完整流程",
+        "需要逐步界面截图"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#F7FBFA",
+        "ink": "#25463D",
+        "accent": "#3D806D",
+        "muted": "#6A867A",
+        "soft": "#E2F0EA",
+        "line": "#BFD9CD",
+        "font": "sans",
+        "label": "轻松行动 / MOVE NOTES",
+        "coverLayout": "steps"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "scrapbook",
+      "name": "日常手账",
+      "original_template_id": "pet-journal",
+      "original_template_name": "毛孩子手账 · 观察卡片",
+      "source_layout_id": "scrapbook",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "scrapbook",
+        "coffee",
+        "matrix",
+        "editorial"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "错位便签卡片"
+        ],
+        "heading": {
+          "x": 95,
+          "y": 160,
+          "width": 880,
+          "height": 250,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 93,
+          "y": 475,
+          "width": 874
+        },
+        "arrangement": "浅底圆角外框；纵向纸色便签，奇偶错位18px，每卡上方胶带图形与偏移阴影",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "生活细节、宠物观察、个人复盘",
+        "偏亲切感的短札记"
+      ],
+      "avoid": [
+        "需要严肃参数密集对照",
+        "必须包含真实宠物照片",
+        "将生活观察写成专业诊断"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FFF9F6",
+        "ink": "#593E38",
+        "accent": "#A66A55",
+        "muted": "#97786C",
+        "soft": "#F5E5DB",
+        "line": "#E6CBBB",
+        "font": "sans",
+        "label": "毛孩子手账 / PET JOURNAL",
+        "coverLayout": "scrapbook"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "matrix",
+      "name": "任务象限",
+      "original_template_id": "task-edit",
+      "original_template_name": "任务留白 · 清晰象限",
+      "source_layout_id": "matrix",
+      "source_page_count": 4,
+      "source_page_layouts": [
+        "matrix",
+        "steps",
+        "planner",
+        "checklist"
+      ],
+      "structure": {
+        "reading_order": [
+          "眉题与标题",
+          "强调色分隔线",
+          "分类网格"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 145,
+          "width": 920,
+          "height": 225,
+          "size": 82,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 475,
+          "width": 920
+        },
+        "arrangement": "1条单列，其余2列；第一卡浅底强调；4条形成2×2，但不会自动推断象限轴",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "任务分类、短参数、材料分类",
+        "同层级的2–4组信息"
+      ],
+      "avoid": [
+        "把标题任务象限当自动计算优先级",
+        "条目长短相差极大",
+        "需要数值图表或坐标轴"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FAF8FB",
+        "ink": "#3E344B",
+        "accent": "#79618E",
+        "muted": "#85758F",
+        "soft": "#EEE7F3",
+        "line": "#D9CBDF",
+        "font": "sans",
+        "label": "少一点更清楚 / TASK EDIT",
+        "coverLayout": "matrix"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    },
+    {
+      "id": "brand",
+      "name": "品牌档案",
+      "original_template_id": "brand-profile",
+      "original_template_name": "品牌档案 · 真实信息页",
+      "source_layout_id": "brand",
+      "source_page_count": 5,
+      "source_page_layouts": [
+        "brand",
+        "editorial",
+        "matrix",
+        "steps",
+        "brand"
+      ],
+      "structure": {
+        "reading_order": [
+          "浅色通栏标题",
+          "强调横线",
+          "左标签、右说明"
+        ],
+        "heading": {
+          "x": 80,
+          "y": 157,
+          "width": 920,
+          "height": 220,
+          "size": 81,
+          "min": 38,
+          "weight": 700,
+          "leading": 1.18
+        },
+        "body": {
+          "x": 80,
+          "y": 489,
+          "width": 920
+        },
+        "arrangement": "顶部310px浅色标题底；左235px标签、右625px说明，内容行细线分隔",
+        "fixed_decorative_text": []
+      },
+      "fit": [
+        "真实品牌、产品与服务信息",
+        "名称/参数/场景/限制等标签式说明"
+      ],
+      "avoid": [
+        "未填占位字段直接发布",
+        "无证据的销量、客户、价格和承诺",
+        "必须放产品照片或logo槽位"
+      ],
+      "editable_fields": [
+        "page.kicker",
+        "page.title",
+        "page.content",
+        "page.layout"
+      ],
+      "theme_fields": [
+        "theme.paper",
+        "theme.ink",
+        "theme.accent",
+        "theme.muted",
+        "theme.soft",
+        "theme.line",
+        "theme.font",
+        "theme.label",
+        "theme.coverLayout"
+      ],
+      "source_theme": {
+        "paper": "#FDFBF8",
+        "ink": "#341D28",
+        "accent": "#91263F",
+        "muted": "#7C656D",
+        "soft": "#F1E5E8",
+        "line": "#DFC5CE",
+        "font": "serif",
+        "label": "品牌档案 / BRAND PROFILE",
+        "coverLayout": "brand"
+      },
+      "skill_extension_fields": [
+        "theme.footer"
+      ]
+    }
+  ],
+  "skill_extensions": {
+    "origin": "本次技能迁移新增，不属于墨芽原模板字段",
+    "fields": {
+      "theme.footer": {
+        "default": "墨芽 MOYA",
+        "applies_to": "all"
+      },
+      "theme.editorialLabel": {
+        "default": "日\n常\n笔\n记",
+        "applies_to": "editorial"
+      },
+      "theme.splitLabel": {
+        "default": "搭配\n笔记",
+        "applies_to": "split"
+      },
+      "theme.plannerLabel": {
+        "default": "计划留白  /  按自己的节奏完成",
+        "applies_to": "planner"
+      }
+    },
+    "note": "保留editable_fields/theme_fields作为原实现契约；新增字段列在skill_extension_fields。"
+  }
+}

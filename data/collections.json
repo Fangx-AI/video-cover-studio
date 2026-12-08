@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "local_verified_date": "2026-12-08",
+  "verification_timezone": "Asia/Shanghai",
+  "metrics_notice": "Likes are historical visible capture snapshots, not live metrics or an official platform-wide ranking.",
+  "rights_notice": "Reference covers remain third-party material; inclusion is not a grant of rights to republish a source cover as original work.",
+  "primary_selection": {
+    "general": "Authoritative source catalog, one record per note ID.",
+    "ai": "Active note IDs, latest capture snapshot per note; successful current downloads only.",
+    "history": "Non-current source snapshots; excluded from current recommendation catalog.",
+    "inventory": "All source inventory files, globally deduplicated by actual SHA-256."
+  },
+  "collections": {
+    "general": {
+      "current_records": 1569,
+      "unique_notes": 1569,
+      "current_unique_images": 1569,
+      "inventory_images": 1580,
+      "non_current_inventory_images": 11,
+      "history_records": 31,
+      "history_unique_images": 28,
+      "raw_source_rows": 1600,
+      "categories": {
+        "习惯养成": 38,
+        "亲子陪伴": 39,
+        "便当备餐": 44,
+        "兴趣入门": 48,
+        "咖啡探店": 57,
+        "品牌故事": 40,
+        "城市漫步": 57,
+        "好物分享": 36,
+        "学习方法": 38,
+        "宠物日常": 46,
+        "家居收纳": 64,
+        "情绪记录": 38,
+        "户外徒步": 39,
+        "手工创作": 30,
+        "护肤": 58,
+        "摄影技巧": 41,
+        "效率工具": 33,
+        "数码体验": 55,
+        "旅行攻略": 98,
+        "校园生活": 35,
+        "活动策划": 40,
+        "独居生活": 36,
+        "生活记录": 64,
+        "电商种草": 40,
+        "穿搭": 61,
+        "美妆": 60,
+        "美食分享": 55,
+        "职场成长": 103,
+        "节日灵感": 40,
+        "装修": 39,
+        "读书笔记": 55,
+        "运动健身": 42
+      },
+      "captured_at": {
+        "first": "2026-10-04T13:50:16.041Z",
+        "last": "2026-10-04T15:04:24.207Z"
+      },
+      "minimum_captured_visible_likes": 2,
+      "records_with_captured_visible_likes": 1568,
+      "inventory_bytes": 83458466
+    },
+    "ai": {
+      "current_records": 3930,
+      "unique_notes": 3930,
+      "current_unique_images": 3929,
+      "inventory_images": 4164,
+      "non_current_inventory_images": 235,
+      "history_records": 235,
+      "history_unique_images": 235,
+      "raw_source_rows": 4284,
+      "categories": {
+        "AI": 3930
+      },
+      "captured_at": {
+        "first": "2026-10-04T15:21:47.673Z",
+        "last": "2026-10-13T08:44:47.695Z"
+      },
+      "minimum_captured_visible_likes": 1000,
+      "records_with_captured_visible_likes": 3930,
+      "inventory_bytes": 65535862
+    }
+  },
+  "intersections": {
+    "current_note_ids": 14,
+    "current_image_sha256": 8,
+    "inventory_image_sha256": 11
+  },
+  "totals": {
+    "current_records": 5499,
+    "unique_current_note_ids": 5485,
+    "current_unique_images": 5490,
+    "inventory_unique_images": 5733,
+    "history_records": 266,
+    "history_only_inventory_images": 243,
+    "inventory_bytes": 148808620,
+    "current_image_bytes": 144833618
+  },
+  "validation": {
+    "missing_current_image_references": 0,
+    "sha256_mismatches": 0
+  }
+}

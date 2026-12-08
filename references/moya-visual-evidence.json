@@ -1,0 +1,1630 @@
+{
+  "schema_version": 1,
+  "source": "原工程 work/xhs-ai-cover-visual-review.json，27条目的性人工视觉抽查",
+  "scope": "保留既有逐图观察；本轮重新打开样本3、14、17，逐文件字节SHA核对27张；不代表逐图分析全部图库。",
+  "sampling_rule": "Prefer actual captured likes ≥5000, 1–2 high-like notes per explicit AI tool/use name, distinct note IDs and distinct primary actual image SHA-256.",
+  "limits": [
+    "目的性选样，不是随机样本、总体比例或点击效果因果研究",
+    "采集时可见点赞不是实时数据；封面主张不等于功能事实",
+    "照片式画面不是实拍认证，生成方式未知保留unknown",
+    "只有note_id与当前主封面sha256同时匹配才可称当前有效视觉案例",
+    "源图未识别完整文字时title_words为空，不补写标题",
+    "collection_case_ids只包含本次current catalog精确匹配记录；跨collection同笔记不是新增独立视觉样本"
+  ],
+  "catalog_verification": {
+    "catalog": "data/catalog.jsonl",
+    "catalog_present": true,
+    "catalog_sha256": "0a455cf17fa57963456b94f6028fac429c5007a1fde7d5f079977035f22bbe0f",
+    "method": "exact note_id + primary sha256, no note-only inheritance"
+  },
+  "summary": {
+    "source_samples": 27,
+    "source_distinct_notes": 27,
+    "source_distinct_images": 27,
+    "source_actual_file_hash_matches": 27,
+    "reopened_samples": [
+      3,
+      14,
+      17
+    ],
+    "current_exact_match_samples": 27,
+    "current_excluded_samples": 0,
+    "current_ai_exact_match_samples": 27,
+    "current_image_hash_matches": 27,
+    "current_general_exact_match_samples": 0,
+    "matched_collection_records": 27,
+    "population_visual_review_claim": false,
+    "causal_claim": false
+  },
+  "samples": [
+    {
+      "sample_number": 1,
+      "note_id": "6a85451f00000000250109d5",
+      "sha256": "7e0c1d8c756ed5de851d27c0f49b866ff9020853fd45665bc077c8c913de61e2",
+      "source_actual_file_sha256": "7e0c1d8c756ed5de851d27c0f49b866ff9020853fd45665bc077c8c913de61e2",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6a85451f00000000250109d5"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6a85451f00000000250109d5",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "ChatGPT",
+        "被平台报警"
+      ],
+      "observed_layout": "竖版上下分区；上半部为人物近景，白色下半部为黑色衬线大标题、短引文和细分隔线。",
+      "colors": [
+        "白",
+        "灰褐人物画面"
+      ],
+      "visual_kinds": [
+        "人物照片式画面",
+        "新闻文字卡片"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 1067
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "仅记录可见新闻封面结构；人物身份及报道内容未独立核验。",
+      "likes_at_capture": 31000,
+      "query_at_capture": "ChatGPT",
+      "captured_at": "2026-10-04T15:46:34.671Z",
+      "sort_observed_at": "2026-10-04T15:46:08.485Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 2,
+      "note_id": "67fd121b000000001b0389a6",
+      "sha256": "62dfa3b8147790ea25d13fd0534401c1df751e96608c2eb2674c6db6d19c3577",
+      "source_actual_file_sha256": "62dfa3b8147790ea25d13fd0534401c1df751e96608c2eb2674c6db6d19c3577",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:67fd121b000000001b0389a6"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/67fd121b000000001b0389a6",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "How people are treating ChatGPT",
+        "rewrite my CV",
+        "帮我改一下简历"
+      ],
+      "observed_layout": "人物近景占主要区域；顶部两行英文白字黑描边与一行中文标题，底部双语短字幕。",
+      "colors": [
+        "浅米黄",
+        "白色室内",
+        "深青衣服"
+      ],
+      "visual_kinds": [
+        "人物照片式画面",
+        "双语字幕"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "看起来是人物视频画面；不推断原视频内容或拍摄真实性。",
+      "likes_at_capture": 27000,
+      "query_at_capture": "ChatGPT",
+      "captured_at": "2026-10-04T15:46:09.927Z",
+      "sort_observed_at": "2026-10-04T15:46:08.485Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 3,
+      "note_id": "67ac226c000000002901dc23",
+      "sha256": "a8de8d596e7a279663f2794d8011106d0d3955bf593e61df705410ecea98c84d",
+      "source_actual_file_sha256": "a8de8d596e7a279663f2794d8011106d0d3955bf593e61df705410ecea98c84d",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:67ac226c000000002901dc23"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/67ac226c000000002901dc23",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Deepseek",
+        "十大组合",
+        "第一期"
+      ],
+      "observed_layout": "顶部产品名和大黄色标题；中央人物抠图带黄白轮廓，多个工具图标倾斜叠放于下方；深色电路装饰背景。",
+      "colors": [
+        "黑",
+        "深青",
+        "亮青",
+        "黄"
+      ],
+      "visual_kinds": [
+        "人物抠图式画面",
+        "工具标志拼贴",
+        "海报大字"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "工具标志属于图形元素，未见实际应用界面截图。",
+      "likes_at_capture": 520000,
+      "query_at_capture": "DeepSeek",
+      "captured_at": "2026-10-04T15:48:45.352Z",
+      "sort_observed_at": "2026-10-04T15:47:45.682Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": true
+      }
+    },
+    {
+      "sample_number": 4,
+      "note_id": "67a6d6c9000000001801afde",
+      "sha256": "be94d8e55ac2bb7ce033a03453ce85db2836673e4da840d074809095807457ce",
+      "source_actual_file_sha256": "be94d8e55ac2bb7ce033a03453ce85db2836673e4da840d074809095807457ce",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:67a6d6c9000000001801afde"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/67a6d6c9000000001801afde",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "把DeepSeek当作专属的搞钱教练"
+      ],
+      "observed_layout": "人物面部居中占满竖版；下方单行粗白字字幕，重点词用黄色突出。",
+      "colors": [
+        "米黄室内",
+        "棕黑头发",
+        "白黄字幕"
+      ],
+      "visual_kinds": [
+        "人物照片式画面",
+        "单行字幕"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "内容主张未核验；只读可见字幕与构图。",
+      "likes_at_capture": 117000,
+      "query_at_capture": "DeepSeek",
+      "captured_at": "2026-10-04T15:48:18.848Z",
+      "sort_observed_at": "2026-10-04T15:47:45.682Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 5,
+      "note_id": "69fde2da000000001a035a7d",
+      "sha256": "67694eb9eb9d61a4e5cf61d27e1035eda2eb4cbcfe87e4f51255cb8b78d72d98",
+      "source_actual_file_sha256": "67694eb9eb9d61a4e5cf61d27e1035eda2eb4cbcfe87e4f51255cb8b78d72d98",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:69fde2da000000001a035a7d"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/69fde2da000000001a035a7d",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Claude",
+        "无代码开发"
+      ],
+      "observed_layout": "横版；左侧人物半身与手势，右侧大型白色圆角卡片放 Claude 字标、图标和灰色副标题。",
+      "colors": [
+        "浅蓝",
+        "白",
+        "深蓝",
+        "浅灰"
+      ],
+      "visual_kinds": [
+        "人物照片式画面",
+        "工具标志卡片"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 480
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "图标与标题卡片不等同工具界面截图。",
+      "likes_at_capture": 117000,
+      "query_at_capture": "AI",
+      "captured_at": "2026-10-04T15:30:35.221Z",
+      "sort_observed_at": "2026-10-04T15:21:01.596Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 6,
+      "note_id": "69fa57f7000000002301c833",
+      "sha256": "94c04bc759dd76cba3dca640fc63b2fdd947f4ed518b82a551771b31081e7288",
+      "source_actual_file_sha256": "94c04bc759dd76cba3dca640fc63b2fdd947f4ed518b82a551771b31081e7288",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:69fa57f7000000002301c833"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/69fa57f7000000002301c833",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Claude Code",
+        "全解"
+      ],
+      "observed_layout": "竖版；黄色黑阴影产品名占顶部，左右白色大字分开，中央人物与海盗船/方向盘场景，右下角黄色发光工具吉祥物。",
+      "colors": [
+        "蓝色天空海面",
+        "棕色船体",
+        "黄",
+        "白"
+      ],
+      "visual_kinds": [
+        "人物场景合成式画面",
+        "工具图形",
+        "海报大字"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 854
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": null,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "场景合成或生成方式无法只凭封面确认。",
+      "likes_at_capture": 35000,
+      "query_at_capture": "Claude",
+      "captured_at": "2026-10-04T15:49:50.847Z",
+      "sort_observed_at": "2026-10-04T15:49:02.976Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 7,
+      "note_id": "6943ccf2000000000d035f32",
+      "sha256": "def17dcf61a18a3f4a968d373d5f043b6a36d11cc041a096c172f2c30664e982",
+      "source_actual_file_sha256": "def17dcf61a18a3f4a968d373d5f043b6a36d11cc041a096c172f2c30664e982",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6943ccf2000000000d035f32"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6943ccf2000000000d035f32",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Gemini 3",
+        "的正确打开方式！"
+      ],
+      "observed_layout": "深色竖版；左上小署名，红色产品名加白色大标题左对齐，中下部独立放蓝紫渐变四角星标志。",
+      "colors": [
+        "黑灰",
+        "红",
+        "白",
+        "蓝紫渐变"
+      ],
+      "visual_kinds": [
+        "标题海报",
+        "工具标志"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 854
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "graphic-layout"
+      },
+      "limitations": "没有照片、界面或条目清单。",
+      "likes_at_capture": 22000,
+      "query_at_capture": "ChatGPT",
+      "captured_at": "2026-10-04T15:46:24.146Z",
+      "sort_observed_at": "2026-10-04T15:46:08.485Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 8,
+      "note_id": "6937d4bd000000001e02c2c4",
+      "sha256": "1bbca91a105dfa5bc38e81b981a8d19c141c29e9a8e8a47061b7623091a07e40",
+      "source_actual_file_sha256": "1bbca91a105dfa5bc38e81b981a8d19c141c29e9a8e8a47061b7623091a07e40",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6937d4bd000000001e02c2c4"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6937d4bd000000001e02c2c4",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "全网最全的gemini教程他来了！"
+      ],
+      "observed_layout": "竖版室内屏幕演示画面；前景伸手，中央电脑显示深色粒子图，下方 RGB 键盘；白色圆角字幕横放屏幕前。",
+      "colors": [
+        "浅灰墙面",
+        "深灰屏幕",
+        "橙色粒子",
+        "彩色键盘"
+      ],
+      "visual_kinds": [
+        "实物照片式画面",
+        "屏幕效果演示",
+        "短字幕"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "可见物理显示器上的效果演示；并非单独导出的应用界面截图，效果生成方式未核验。",
+      "likes_at_capture": 19000,
+      "query_at_capture": "AI编程",
+      "captured_at": "2026-10-04T15:40:17.137Z",
+      "sort_observed_at": "2026-10-04T15:39:19.248Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 9,
+      "note_id": "6a080fda000000003502d325",
+      "sha256": "b26a315117a44c79f901fa7e74ee204d8e4c23fcd119cc6660967d0c995f5e40",
+      "source_actual_file_sha256": "b26a315117a44c79f901fa7e74ee204d8e4c23fcd119cc6660967d0c995f5e40",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6a080fda000000003502d325"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6a080fda000000003502d325",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Codex",
+        "终极教程"
+      ],
+      "observed_layout": "顶部白色带黑阴影产品名，下面黄色副标题；左中部工具图标发黄光，右中人物骑扫帚向前伸手，底部云层。",
+      "colors": [
+        "蓝天",
+        "白云",
+        "黄",
+        "紫蓝图标"
+      ],
+      "visual_kinds": [
+        "人物奇幻场景合成式画面",
+        "工具标志",
+        "海报大字"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 854
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": null,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "封面为奇幻合成式构图，不能据此断言 AI 生成来源。",
+      "likes_at_capture": 130000,
+      "query_at_capture": "AI工具",
+      "captured_at": "2026-10-04T15:38:46.255Z",
+      "sort_observed_at": "2026-10-04T15:34:17.190Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 10,
+      "note_id": "6a50c9910000000015027a5d",
+      "sha256": "9b37510dea64f8a42699bc1aee939b456117907a334507864c171211f9e6945c",
+      "source_actual_file_sha256": "9b37510dea64f8a42699bc1aee939b456117907a334507864c171211f9e6945c",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6a50c9910000000015027a5d"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6a50c9910000000015027a5d",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "6分钟",
+        "AI做网页",
+        "全流程",
+        "纯小白上手"
+      ],
+      "observed_layout": "人物正面居中，顶部黄色数字与白色大字；右侧三个绿色勾选条目；底部黄色刷痕上大标题，最下四个步骤图标用箭头串联。",
+      "colors": [
+        "灰米室内",
+        "黄",
+        "白",
+        "绿"
+      ],
+      "visual_kinds": [
+        "人物照片式画面",
+        "卖点条目",
+        "流程图标"
+      ],
+      "image_size": {
+        "width": 535,
+        "height": 712
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "下方是步骤图标，不是实际网页编辑器截图。",
+      "likes_at_capture": 62000,
+      "query_at_capture": "AI头像",
+      "captured_at": "2026-10-04T15:54:13.705Z",
+      "sort_observed_at": "2026-10-04T15:53:24.079Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 11,
+      "note_id": "681614a100000000220292d0",
+      "sha256": "b7c672f5fdcdd1818814451acad55f24f9c72127f5e67bd4f9f9479f32847245",
+      "source_actual_file_sha256": "b7c672f5fdcdd1818814451acad55f24f9c72127f5e67bd4f9f9479f32847245",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:681614a100000000220292d0"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/681614a100000000220292d0",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "用Cursor后",
+        "vibe coding工作流",
+        "完整步骤",
+        "Add context"
+      ],
+      "observed_layout": "深蓝社交帖子式页面；顶部头像/署名，下方白色段落与第一条步骤；底部嵌入暗色提示词输入界面，含蓝色 Send 按钮。",
+      "colors": [
+        "深蓝",
+        "黑紫界面",
+        "白",
+        "蓝按钮"
+      ],
+      "visual_kinds": [
+        "社交文字截图式画面",
+        "工具输入界面截图"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 815
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": true,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "interface-and-text-layout"
+      },
+      "limitations": "可见输入界面；不推断账号归属或工作流效果。",
+      "likes_at_capture": 11000,
+      "query_at_capture": "AI工作流",
+      "captured_at": "2026-10-04T16:54:50.990Z",
+      "sort_observed_at": "2026-10-04T16:54:49.391Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 12,
+      "note_id": "67e82fe5000000001d02051b",
+      "sha256": "cc9d05a9350d7b182a747eac0cb76963b37ce9fefaa0e7c8a69381e6a4648f14",
+      "source_actual_file_sha256": "cc9d05a9350d7b182a747eac0cb76963b37ce9fefaa0e7c8a69381e6a4648f14",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:67e82fe5000000001d02051b"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/67e82fe5000000001d02051b",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "10分钟!!",
+        "Cursor AI",
+        "开发小程序",
+        "并发布上线！"
+      ],
+      "observed_layout": "横版黑底；左侧紫色手机屏幕示意，右侧时钟图标与分行大文字；工具名青色、小程序黄色、发布上线淡棕。",
+      "colors": [
+        "黑",
+        "紫",
+        "白",
+        "青",
+        "黄"
+      ],
+      "visual_kinds": [
+        "手机示意图",
+        "大标题海报"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 480
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": null,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "graphic-layout"
+      },
+      "limitations": "手机画面是嵌入屏幕示意，无法仅凭封面确认真实应用截图。",
+      "likes_at_capture": 9551,
+      "query_at_capture": "AI音乐",
+      "captured_at": "2026-10-04T16:01:36.944Z",
+      "sort_observed_at": "2026-10-04T16:00:16.700Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 13,
+      "note_id": "69c3d5860000000022024266",
+      "sha256": "08b69dcc0252324dbb40cbb6afb7ca97a0cc0f591024725a8d0461055446ede7",
+      "source_actual_file_sha256": "08b69dcc0252324dbb40cbb6afb7ca97a0cc0f591024725a8d0461055446ede7",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:69c3d5860000000022024266"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/69c3d5860000000022024266",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "NotebookLM",
+        "太好用啦！！"
+      ],
+      "observed_layout": "竖版人物自拍式近景占满画面；下部两行粗白字黑描边，NotebookLM 下有黄色刷痕。",
+      "colors": [
+        "米黄室内",
+        "粉衣服",
+        "白",
+        "黄"
+      ],
+      "visual_kinds": [
+        "人物照片式画面",
+        "大字字幕"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "工具使用感受属于封面作者表达，未核验效果。",
+      "likes_at_capture": 26000,
+      "query_at_capture": "NotebookLM",
+      "captured_at": "2026-10-04T16:35:47.592Z",
+      "sort_observed_at": "2026-10-04T16:35:46.366Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 14,
+      "note_id": "692665e6000000001e03a68f",
+      "sha256": "758b113f99c9dad57a8824e7bea80af9ba1019f28aa1aae5011d01765256f846",
+      "source_actual_file_sha256": "758b113f99c9dad57a8824e7bea80af9ba1019f28aa1aae5011d01765256f846",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:692665e6000000001e03a68f"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/692665e6000000001e03a68f",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "NotebookLM + Nano Banana = AI PPT",
+        "Create notebook",
+        "非常非常的震撼"
+      ],
+      "observed_layout": "横版浏览器/工具界面作底图；中央三块蓝色矩形文字覆盖，上部保留导航；左下黑色字幕，右下人物画中画。",
+      "colors": [
+        "白灰界面",
+        "蓝文字块",
+        "黑字幕"
+      ],
+      "visual_kinds": [
+        "工具界面截图",
+        "文字覆盖",
+        "人物画中画"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 480
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": true,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "interface-composite"
+      },
+      "limitations": "只确认界面与可见覆盖文字，不核验 PPT 功能宣传或结果质量。",
+      "likes_at_capture": 22000,
+      "query_at_capture": "NotebookLM",
+      "captured_at": "2026-10-04T16:37:23.030Z",
+      "sort_observed_at": "2026-10-04T16:35:46.366Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": true
+      }
+    },
+    {
+      "sample_number": 15,
+      "note_id": "68b42bd2000000001d02309a",
+      "sha256": "8fc82c6b7647e17356e77def48821a4f9d096ad79e3efbfb99855713ca5c5886",
+      "source_actual_file_sha256": "8fc82c6b7647e17356e77def48821a4f9d096ad79e3efbfb99855713ca5c5886",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:68b42bd2000000001d02309a"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/68b42bd2000000001d02309a",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "P图真神"
+      ],
+      "observed_layout": "竖版；顶部亮绿黑描边大字；中央人物头部、巨大香蕉和手臂以白色描边组合，背景是金色殿堂/冠饰式场景。",
+      "colors": [
+        "金棕",
+        "黄香蕉",
+        "亮绿",
+        "白"
+      ],
+      "visual_kinds": [
+        "人物/香蕉场景合成式画面",
+        "大标题"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 854
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": null,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "可见合成式构图，生成工具和来源无法只凭图片独立判断。",
+      "likes_at_capture": 20000,
+      "query_at_capture": "AI工具",
+      "captured_at": "2026-10-04T15:38:23.487Z",
+      "sort_observed_at": "2026-10-04T15:34:17.190Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 16,
+      "note_id": "692586df000000000d03e6cf",
+      "sha256": "be7d9800dc7e439027f8351ea2b6db794468fbc4133085a855dfdaef7c216178",
+      "source_actual_file_sha256": "be7d9800dc7e439027f8351ea2b6db794468fbc4133085a855dfdaef7c216178",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:692586df000000000d03e6cf"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/692586df000000000d03e6cf",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "NanoBananaPro",
+        "三个免费使用渠道",
+        "Gemini",
+        "Trickle"
+      ],
+      "observed_layout": "白色褶皱纸纹背景；顶部倾斜灰色横幅放绿色产品名和白色大标题；下部三个白色圆角工具图标卡片呈三角分布并加黑色标签。",
+      "colors": [
+        "白纸纹",
+        "灰",
+        "绿",
+        "彩色图标"
+      ],
+      "visual_kinds": [
+        "工具图标清单",
+        "标题卡片"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "graphic-layout"
+      },
+      "limitations": "免费渠道是作者文字主张；未核验现时价格、可用性或商标归属。",
+      "likes_at_capture": 9420,
+      "query_at_capture": "Gemini",
+      "captured_at": "2026-10-04T15:50:23.955Z",
+      "sort_observed_at": "2026-10-04T15:50:22.507Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 17,
+      "note_id": "680b6e99000000001e002731",
+      "sha256": "180455c9af230b6fdf0421cbb5843f846570e179ec9a6407834568eff2e05db4",
+      "source_actual_file_sha256": "180455c9af230b6fdf0421cbb5843f846570e179ec9a6407834568eff2e05db4",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:680b6e99000000001e002731"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/680b6e99000000001e002731",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "AI制作治愈系动画",
+        "手把手保姆级教程"
+      ],
+      "observed_layout": "四张动画风插画拼成 2×2 方格；中部工具小图标和黄色黑描边标题跨图，中央绿色白字教程条。",
+      "colors": [
+        "蓝青",
+        "米黄",
+        "橙色日落",
+        "绿标题条"
+      ],
+      "visual_kinds": [
+        "多张插画示例拼贴",
+        "工具标志",
+        "大字教程条"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": true,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "封面声称 AI 制作，实际可见为多个插画示例；没有原图/生成图前后对比标签。",
+      "likes_at_capture": 24000,
+      "query_at_capture": "AI动画",
+      "captured_at": "2026-10-04T16:05:40.962Z",
+      "sort_observed_at": "2026-10-04T16:05:07.225Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": true
+      }
+    },
+    {
+      "sample_number": 18,
+      "note_id": "68574b230000000013013958",
+      "sha256": "a143d453da4b367f6a97c43c17c7cbaef654cdb9fb69aad5a54855371bd8810d",
+      "source_actual_file_sha256": "a143d453da4b367f6a97c43c17c7cbaef654cdb9fb69aad5a54855371bd8810d",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:68574b230000000013013958"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/68574b230000000013013958",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "即梦",
+        "3.0首尾帧",
+        "提示词公式模板",
+        "保姆级教程"
+      ],
+      "observed_layout": "上部约三分之一为深灰文字标题区，白色品牌名、黄色两行公式与红色圈线；下方为左右分栏的多张动画场景示例，细黑边框分隔。",
+      "colors": [
+        "深灰",
+        "黄",
+        "白",
+        "红圈线",
+        "蓝绿插画"
+      ],
+      "visual_kinds": [
+        "提示词标题卡片",
+        "多张插画示例拼贴"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": true,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "示例被排成展示图组，没有可见原图/生成结果比较标签；不核验版本或生产流程。",
+      "likes_at_capture": 18000,
+      "query_at_capture": "提示词",
+      "captured_at": "2026-10-04T15:59:28.420Z",
+      "sort_observed_at": "2026-10-04T15:58:41.533Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 19,
+      "note_id": "69861e730000000028021111",
+      "sha256": "41501f626fc18db5edf890a09f11ecf0cf396495b29db81ab295b3eece26be4b",
+      "source_actual_file_sha256": "41501f626fc18db5edf890a09f11ecf0cf396495b29db81ab295b3eece26be4b",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:69861e730000000028021111"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/69861e730000000028021111",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "6种实用玩法",
+        "Seedance 2.0",
+        "实在是太好玩了"
+      ],
+      "observed_layout": "顶部巨大黄色黑阴影标题；中央照片式人物与卡通人物并排、前景拿手机，后方霓虹城市广告牌含工具名；底部白色黑描边大字。",
+      "colors": [
+        "黑金城市",
+        "蓝紫霓虹",
+        "黄标题",
+        "白字",
+        "红围巾"
+      ],
+      "visual_kinds": [
+        "人物/卡通场景合成式画面",
+        "工具名称广告牌",
+        "大标题"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "照片式人物和卡通人物同场，不构成明确前后生成对比；实际生成方式未知。",
+      "likes_at_capture": 21000,
+      "query_at_capture": "豆包AI",
+      "captured_at": "2026-10-04T16:43:51.458Z",
+      "sort_observed_at": "2026-10-04T16:43:49.850Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 20,
+      "note_id": "699c1382000000000d00ba39",
+      "sha256": "c57522382c7ce3ea755f712084f0edc9ed3ca04ab020999f8613134b87ac3612",
+      "source_actual_file_sha256": "c57522382c7ce3ea755f712084f0edc9ed3ca04ab020999f8613134b87ac3612",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:699c1382000000000d00ba39"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/699c1382000000000d00ba39",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Seedance2.0",
+        "AI漫剧全流程",
+        "视频续写",
+        "动作迁移",
+        "音色一致"
+      ],
+      "observed_layout": "黑底；顶部红橙渐变产品名与白色大标题；中间 2×3 组暖色动漫场景各带白边框和红色标签；最下两个橙色勾选图标与白色卖点。",
+      "colors": [
+        "黑",
+        "红橙",
+        "白",
+        "棕红动漫场景"
+      ],
+      "visual_kinds": [
+        "多张动漫功能示例拼贴",
+        "功能标签",
+        "大标题"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 854
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": true,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "可见是按功能命名的示例，不是明确原图-生成结果对比；不核验作者功能主张。",
+      "likes_at_capture": 6590,
+      "query_at_capture": "AI",
+      "captured_at": "2026-10-04T15:30:31.263Z",
+      "sort_observed_at": "2026-10-04T15:21:01.596Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 21,
+      "note_id": "6807879d000000001d00b2b7",
+      "sha256": "41c5115be12ec93899a4ceaf3c3e058fcc53b03d1caa8880afdb0f820ed0b7db",
+      "source_actual_file_sha256": "41c5115be12ec93899a4ceaf3c3e058fcc53b03d1caa8880afdb0f820ed0b7db",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6807879d000000001d00b2b7"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6807879d000000001d00b2b7",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Suno",
+        "文档、指南及资源",
+        "AI音乐生成",
+        "保姆级教程"
+      ],
+      "observed_layout": "竖版笔记本电脑照片式画面；上方屏幕显示 Suno 文档页面，下部有键盘；中间白色圆角块放黑色粗标题，下面白字黑阴影大副标题。",
+      "colors": [
+        "白灰页面",
+        "深灰键盘",
+        "黑白文字"
+      ],
+      "visual_kinds": [
+        "实物屏幕照片式画面",
+        "工具页面演示",
+        "大字覆盖"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 854
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "可见物理电脑屏幕上的页面，不是独立界面截图；免费额度等标题主张未核验。",
+      "likes_at_capture": 9801,
+      "query_at_capture": "AI音乐",
+      "captured_at": "2026-10-04T16:00:18.021Z",
+      "sort_observed_at": "2026-10-04T16:00:16.700Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 22,
+      "note_id": "65fd21fe00000000140066ce",
+      "sha256": "70520ad6f31ca0b7ff73869b2cd093d7d3303f19cfa3a8647f6a77a7afb12759",
+      "source_actual_file_sha256": "70520ad6f31ca0b7ff73869b2cd093d7d3303f19cfa3a8647f6a77a7afb12759",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:65fd21fe00000000140066ce"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/65fd21fe00000000140066ce",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [],
+      "observed_layout": "单张竖版油画风人物场景；女子靠桌托腮，右侧烛光与酒杯，红黑衣裙对比白色桌布；下部有无法完整确认的花体署名。",
+      "colors": [
+        "暗棕",
+        "黑",
+        "红",
+        "暖金烛光",
+        "米白"
+      ],
+      "visual_kinds": [
+        "单张绘画风视觉展示"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 850
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "没有清晰可摘录的完整封面文字；题目称 Midjourney，视觉样式是油画风，但不据此独立验证生成过程。",
+      "likes_at_capture": 30000,
+      "query_at_capture": "Midjourney",
+      "captured_at": "2026-10-04T16:46:22.456Z",
+      "sort_observed_at": "2026-10-04T16:46:21.120Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 23,
+      "note_id": "643e6c93000000000800e5bb",
+      "sha256": "50b5aa27048dcb74ecbcf954219c26de432f2b7b17e7624550e211866ca2d821",
+      "source_actual_file_sha256": "50b5aa27048dcb74ecbcf954219c26de432f2b7b17e7624550e211866ca2d821",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:643e6c93000000000800e5bb"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/643e6c93000000000800e5bb",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "阳光果橘",
+        "SUNSHINE FRUIT ORANGE",
+        "500g"
+      ],
+      "observed_layout": "单张产品包装照片/样机式展示；白橙包装盒居中偏右，盒正面橘子插画，后方橙色圆形与绿色几何台面，左侧有一颗橘子。",
+      "colors": [
+        "橄榄绿",
+        "橙",
+        "奶白"
+      ],
+      "visual_kinds": [
+        "产品包装样机式单张展示"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "实物拍摄、3D 渲染或生成图来源无法从封面确认；包装文字不作为品牌/商品验证。",
+      "likes_at_capture": 17000,
+      "query_at_capture": "Midjourney",
+      "captured_at": "2026-10-04T16:46:22.456Z",
+      "sort_observed_at": "2026-10-04T16:46:21.120Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 24,
+      "note_id": "6a117d000000000036000b00",
+      "sha256": "979ca912423d19f8043376fd7df839885608bf5197cda8bb23e170ed918379af",
+      "source_actual_file_sha256": "979ca912423d19f8043376fd7df839885608bf5197cda8bb23e170ed918379af",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6a117d000000000036000b00"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6a117d000000000036000b00",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "普通人玩国产的就够了",
+        "Cursor",
+        "Visual Studio Code",
+        "Codex",
+        "Windsurf"
+      ],
+      "observed_layout": "竖版桌面图标截图式画面；橙棕背景上分行摆放多个带快捷方式箭头的工具图标和标签；左侧纵排黄色黑描边大字。",
+      "colors": [
+        "橙棕",
+        "黄标题",
+        "彩色工具图标"
+      ],
+      "visual_kinds": [
+        "系统桌面截图式画面",
+        "工具图标清单",
+        "竖排标题"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": true,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "interface-and-text-layout"
+      },
+      "limitations": "看到桌面快捷方式和标签；不推断安装、账号、性能比较或可用性。",
+      "likes_at_capture": 39000,
+      "query_at_capture": "AI智能体",
+      "captured_at": "2026-10-04T15:44:42.482Z",
+      "sort_observed_at": "2026-10-04T15:44:41.303Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 25,
+      "note_id": "6a084253000000003601c6a5",
+      "sha256": "2b3ae7f2ca68e3f10a2a5d74ccfe30c384bda714bd9203e0c22ebd12f80d32e2",
+      "source_actual_file_sha256": "2b3ae7f2ca68e3f10a2a5d74ccfe30c384bda714bd9203e0c22ebd12f80d32e2",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6a084253000000003601c6a5"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6a084253000000003601c6a5",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "RHTV来袭",
+        "一人也能造电影大片"
+      ],
+      "observed_layout": "浅灰底；顶部倾斜亮绿产品/栏目大字与白字，黄绿色刷痕横幅放黑色标题；中央人物与下方微缩电影片场、摄像机和灯光设备同场。",
+      "colors": [
+        "浅灰",
+        "亮绿",
+        "黄绿",
+        "黑白人物衣服"
+      ],
+      "visual_kinds": [
+        "人物与微缩片场合成式画面",
+        "标题刷痕"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 854
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": null,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "只描述人物与微缩场景的可见比例构图；不推断 AI 生成、真实拍摄或工具能力。",
+      "likes_at_capture": 28000,
+      "query_at_capture": "AI智能体",
+      "captured_at": "2026-10-04T15:45:26.667Z",
+      "sort_observed_at": "2026-10-04T15:44:41.303Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 26,
+      "note_id": "68ff75f2000000000700c924",
+      "sha256": "dd190546263271458e54fea07df234d55f1d7a93bce53de9f63c1c9c715f7229",
+      "source_actual_file_sha256": "dd190546263271458e54fea07df234d55f1d7a93bce53de9f63c1c9c715f7229",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:68ff75f2000000000700c924"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/68ff75f2000000000700c924",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [
+        "Eleven Labs",
+        "Google NANO BANANA",
+        "Veo 3.1",
+        "Higgsfield",
+        "当你学会用AI做跨境"
+      ],
+      "observed_layout": "竖版；上半部多个工具标志与功能短词通过虚线连成流程，中部紫黄黑阴影大标题；下半部两个人物并排，服装不同，背后是浅色室内窗户。",
+      "colors": [
+        "米白室内",
+        "黑色标签卡",
+        "紫",
+        "黄"
+      ],
+      "visual_kinds": [
+        "工具标志流程图",
+        "人物并排对照画面",
+        "大标题"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 853
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": true,
+        "generated_image_comparison": null,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": false,
+        "multi_visual_display": null,
+        "visual_comparison": true,
+        "image_origin": "unknown"
+      },
+      "limitations": "可见人物服装对照和处理功能标签，但没有明确原图/生成图标注或实际处理记录，不能确认哪一侧为生成结果。",
+      "likes_at_capture": 408000,
+      "query_at_capture": "AI视频",
+      "captured_at": "2026-10-04T15:44:09.322Z",
+      "sort_observed_at": "2026-10-04T15:43:14.369Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    },
+    {
+      "sample_number": 27,
+      "note_id": "6a1719ec000000000f03ac00",
+      "sha256": "f00f915a35e376ed13b1f99a0329368d75d8ff8fdc6674e6fb9f0d98cf3ebc1f",
+      "source_actual_file_sha256": "f00f915a35e376ed13b1f99a0329368d75d8ff8fdc6674e6fb9f0d98cf3ebc1f",
+      "source_bytes_match": true,
+      "current_image_bytes_match": true,
+      "collection_case_ids": [
+        "ai:6a1719ec000000000f03ac00"
+      ],
+      "verified_current": true,
+      "verified_current_ai": true,
+      "verified_current_general": false,
+      "current_verification": "matched_note_and_primary_sha",
+      "current_note_present": true,
+      "public_post_url": "https://www.xiaohongshu.com/explore/6a1719ec000000000f03ac00",
+      "post_url_status": "derived_public_note_permalink; current page availability not independently verified",
+      "title_words": [],
+      "observed_layout": "竖版单张插画；上半部大面积黑色留白，下半部金色画框沿对角线放置；画外人物贴近画内人物，红色地面与白色边缘形成几何分区。",
+      "colors": [
+        "黑",
+        "红",
+        "金框",
+        "白",
+        "蓝衣服"
+      ],
+      "visual_kinds": [
+        "单张叙事插画视觉展示"
+      ],
+      "image_size": {
+        "width": 640,
+        "height": 910
+      },
+      "typography_measurement": "未测量字体文件或精确字号；仅保留人工可见描述",
+      "observed_classification": {
+        "physical_photo_like": false,
+        "generated_image_comparison": false,
+        "tool_screenshot": false,
+        "pure_text_list": false,
+        "single_visual_display": true,
+        "multi_visual_display": null,
+        "visual_comparison": null,
+        "image_origin": "unknown"
+      },
+      "limitations": "没有清晰可见文字；描绘人和画框的叙事情景，不是原图/生成图比较，生产方式未核验。",
+      "likes_at_capture": 120000,
+      "query_at_capture": "AI绘画",
+      "captured_at": "2026-10-04T15:41:01.702Z",
+      "sort_observed_at": "2026-10-04T15:40:56.434Z",
+      "visual_review": {
+        "source_status": "manually-viewed",
+        "source_reviewed_at": "2026-10-05T02:43:26.911Z",
+        "reopened_during_migration": false
+      }
+    }
+  ]
+}
