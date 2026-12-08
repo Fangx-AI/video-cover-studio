@@ -26,7 +26,7 @@ async function main() {
     ['xhs-home-tips.png','家居收纳 · 痛点提问','标题先说出用户遇到的困惑'],
     ['xhs-cooking-tips.png','做饭教程 · 三步结构','让图片与步骤一起解释内容'],
     ['career-notes.png','职场经验 · 手绘笔记','用笔记感，让知识结构直接可见']]);
-  const heroBody = text(66,83,'MOYA  /  墨芽封面工作室',32,wine,700)+text(66,193,'小红书封面，',66,ink,700)+text(66,283,'从内容开始。',66,ink,700)+text(70,373,'看案例 · 提炼标题 · 做图 · 改图',29,muted)+text(70,445,'VIDEO COVER STUDIO  /  AGENT SKILL',20,wine,700);
+  const heroBody = text(66,83,'MOYA  /  墨芽封面工作室',32,wine,700)+text(66,205,'5,000+',104,ink,700)+text(66,295,'小红书爆款封面',63,ink,700)+text(70,373,'爬取整理 · 5,279 张千赞封面参考',28,muted)+text(70,445,'VIDEO COVER STUDIO  /  AGENT SKILL',20,wine,700);
   const heroFiles=['github-portrait-retouched.png','xhs-ai-tools.png','xhs-creator.png','career-notes.png'];
   const heroLayers=await Promise.all(heroFiles.map(async(f,i)=>({input:await img(ex(f),190,254),left:940+(i%2)*232,top:45+Math.floor(i/2)*0+(i%2)*65})));
   // Four upright original thumbnails form a small, staggered proof strip.
@@ -45,7 +45,7 @@ async function main() {
   const after=await sharp(ex('github-portrait-retouched.png')).extract(crop).resize(520,647).toBuffer();
   const retouchBody=text(65,75,'只改你想改的地方',44,wine,700)+text(65,125,'虚构人物演示 · 原始输出与轻微美化后的同区域对照',25,muted)+text(230,855,'原始版本',30,ink,700)+text(1050,855,'轻微美化后',30,ink,700)+text(230,900,'保留人物特征与自然肤质；整张原图见作品集',24,muted);
   await sharp(canvas(1800,950,retouchBody)).composite([{input:before,left:230,top:170},{input:after,left:1050,top:170}]).jpeg({quality:94,mozjpeg:true}).toFile(path.join(base,'portrait-retouch.jpg'));
-  const socialBody=text(55,85,'MOYA',55,wine,700)+text(55,140,'墨芽封面工作室',35,wine,700)+text(55,270,'小红书封面，',56,ink,700)+text(55,350,'从内容开始。',56,ink,700)+text(55,438,'真实案例参考 · 原创封面 · 持续修改',23,muted)+text(55,550,'Fangx-AI / video-cover-studio',22,wine,700);
+  const socialBody=text(55,85,'MOYA',55,wine,700)+text(55,140,'墨芽封面工作室',35,wine,700)+text(55,280,'5,000+',88,ink,700)+text(55,365,'小红书爆款封面',44,ink,700)+text(55,438,'5,279 张千赞参考 · 标题提炼 · 封面设计',22,muted)+text(55,550,'Fangx-AI / video-cover-studio',22,wine,700);
   await sharp(canvas(1280,640,socialBody)).composite([{input:await img(ex('github-portrait-retouched.png'),225,300),left:690,top:90},{input:await img(ex('career-notes.png'),225,300),left:975,top:230}]).png({compressionLevel:9}).toFile(path.join(base,'social-preview.png'));
   const files=fs.readdirSync(path.join(base,'examples')).filter(f=>f.endsWith('.png'));
   const manifest=[];

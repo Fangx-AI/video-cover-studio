@@ -21,19 +21,19 @@ GitHub的README用于说明项目用途、价值与上手方式，支持相对�
 | 先找合适案例 | 封面参考图库、真实封面案例 | cover reference library | 图库介绍及示例 |
 | 直接改文字排版 | 可编辑图文模板、中文排版 | editable cover templates | 真实模板预览 |
 | 在Agent里调用 | Codex Skill、Agent Skill | Agent Skill for Codex | 安装和调用 |
-| 改已有图或补横版 | 人物轻微美化、3:4和4:3封面 | light portrait retouching, portrait and landscape covers | 用例和FAQ |
+| 改已有图或补横版 | 人物轻微美化、3:4和4:3封面 | light portrait retouching, portrait and landscape covers | 作品集与使用文档 |
 
-本轮按这些真实意图组织标题、描述、图注与FAQ，不反复粘贴关键词，不添加隐藏词、同义词堆砌、伪造对比评价或批量近似问答页。
+本轮按这些真实意图组织标题、描述与图注，不反复粘贴关键词，不添加隐藏词、同义词堆砌、伪造对比评价或批量近似问答页。
 
 “爆款”对应用户的搜索意图，不写成必然结果。英文主词使用Xiaohongshu / REDnote cover design，不把产品描述成视频剪辑、完整视频生成或通用广告海报工具。其他平台只作为一行补充用途。
 
 ## README的内容顺序
 
 1. 一句话讲清“给谁做什么”，紧接真实成品图。
-2. 主展示采用GitHub科技、AI工具、小红书起号、家居收纳、做饭步骤、职场手绘六种封面，突出大字、问题、经验和步骤；不把旅行电影海报、香氛广告、家居杂志放进主拼图。实际模板页另列，图注区分宿主生成示例、模板原生渲染和第三方参考材料。
+2. 主展示采用GitHub科技、AI工具、小红书起号、家居收纳、做饭步骤、职场手绘六种封面，突出大字、问题、经验和步骤；不把旅行电影海报、香氛广告、家居杂志放进主拼图。主图展示封面效果；人物美化、横竖版和模板细节放入作品集与使用文档。
 3. 放一个可直接复制的调用提示，再给完整安装入口。
 4. 用可核验规模说明参考基础，紧邻数据口径和来源。
-5. FAQ先给答案，再补适用条件：图像能力来自哪里、横竖版如何制作、素材怎么授权。
+5. 首页保留安装与调用入口；按用户要求不设置FAQ、人物修改说明或模板导出说明。
 6. 将工具参数、校验过程和重建方法链接到深层文档。
 
 图片使用仓库相对路径和描述性alt文字，描述实际画面，不把SEO词塞进alt。重要能力、数量和限制同时保留在可见正文中，不只写进海报。GitHub支持Markdown图片及替代文字。[GitHub图片语法](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images)
@@ -42,7 +42,7 @@ GitHub的README用于说明项目用途、价值与上手方式，支持相对�
 
 2026-12-08 已更新并回读远程 About 描述：
 
-> 墨芽 MOYA｜小红书爆款封面制作 Skill：真实案例检索、大字标题、人物抠图与已有图修改，含 5733 张参考图和 12 套可编辑模板。Xiaohongshu / REDnote cover design for AI agents.
+> 墨芽 MOYA｜爬取整理 5000+ 小红书爆款封面，含 5279 张千赞参考。按主题检索、提炼标题与构图，让 AI Agent 帮你设计小红书封面。Xiaohongshu / REDnote cover design Skill.
 
 已写入并回读的 topics：
 
@@ -59,7 +59,15 @@ agent-skills codex editable-templates chinese-typography image-generation refere
 
 单独准备酒红/纸白的**1280×640**分享图，以“小红书封面 Skill”为主标题，突出实体名、知识/经验分享封面和实际成品。按GitHub官方建议使用PNG/JPG/GIF、文件小于1MB；最低推荐尺寸为640×320，1280×640效果更佳。提交图片文件和设置Social preview是两件事，需要在仓库Settings的Social preview中上传。[GitHub社交预览说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview)
 
-**当前状态：分享图已生成，Social preview尚未上传。** 浏览器工具在选择已有标签和创建预览时连续超时；未更改现有设置。图片为1280×640、332,910字节，见[分享图](images/social-preview.png)。页面验证范围见[本轮发布验证](readme-validation.md)。
+**当前状态：分享图已生成，Social preview尚未上传。** 浏览器工具在选择已有标签和创建预览时连续超时；未更改现有设置。图片为1280×640、333,971字节，见[分享图](images/social-preview.png)。页面验证范围见[本轮发布验证](readme-validation.md)。
+
+## 高赞封面数量核对
+
+2026-12-08 对 `data/catalog.jsonl` 全量重算。筛选数值型 `likes >= 1000` 后，按 `sha256` 去重得到 **5,279 张不同当前主图**；按 `note_id` 去重为 **5,274 篇笔记**，集合记录数为 **5,288 条**（AI 3,930，通用 1,358）。另有210条低于千赞、1条未知。
+
+首页使用“爬取整理5,000+小红书爆款封面”和“5,279张千赞封面”，指以上高赞子集；不是将完整5,733张库存全部计成千赞。点赞依据为各案例采集时的可见值。统计采用当前成功主图，不把历史版本重复计入5,279张。
+
+复核算法：读取所有catalog行，保留`isinstance(likes, (int, float)) and likes >= 1000`，分别计算`set(sha256)`与`set(note_id)`的长度。当前catalog本身保留来源、点赞和采集时间，可逐条核查。
 
 ## 所有文案共用的事实表
 
