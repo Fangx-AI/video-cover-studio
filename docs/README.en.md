@@ -20,18 +20,6 @@ MOYA Video Cover Studio (墨芽封面工作室) is an Agent Skill for **Xiaohong
 
 *Original showcase demos created through the host's image-generation tool. All presenters are fictional adults; repository and app interfaces are schematic. Storage comparison cards are staged scenarios. These are finished cover demonstrations, not live customer results or published engagement case studies. See the [showcase](SHOWCASE.md) for individual examples and their provenance.*
 
-**Editable pages for your next post.** Start with 12 text template sets containing 51 default pages. Change the title, copy, colors, and type style; export SVG or HTML, then download a 1080×1440 PNG from the browser.
-
-![Three text-template pages rendered by the bundled editable template engine](images/template-gallery.png)
-
-*Three native template renders, shown separately from the image-generated demos. The full library contains 12 template sets and 51 default pages.*
-
-**Keep working from the version you chose.** Ask for a small portrait touch-up, a wording change, or a separate landscape composition. The workflow keeps your approved image as the reference for the next edit.
-
-![A portrait and landscape cover pair with composition adapted for each ratio](images/ratio-adaptation.jpg)
-
-*3:4 and 4:3 are composed separately. Portrait editing examples use a fictional woman; view the [showcase](SHOWCASE.md) for the comparison and actual image dimensions.*
-
 ## Try it with your agent
 
 ```text
@@ -39,13 +27,6 @@ Use $video-cover-studio to make a Xiaohongshu cover for this video.
 Find relevant examples and inspect 3–5 actual images first.
 Choose one promise the video supports, then propose distinct compositions.
 Create the selected cover and check the saved image dimensions.
-```
-
-Already have a cover you like?
-
-```text
-Keep this approved cover. Retouch the person very lightly while preserving
-their appearance, expression, text, and layout. Then make a separate 4:3 version.
 ```
 
 ## Install the complete skill
@@ -83,10 +64,6 @@ Files were locally verified on **December 8, 2026**. The general captures are fr
 ### Does MOYA include an image-generation model?
 
 MOYA provides the reference library, editable templates, and design workflow. The outputs are cover images and editable text pages; a video can supply the subject, transcript, and source frames. Image creation and editing use the authorized tools available in your host agent. Local library search and text template rendering need no image-generation API.
-
-### Can it make both 3:4 and 4:3 covers?
-
-Yes: portrait and landscape covers are composed separately. The built-in text templates are native **3:4, 1080×1440**. Presenter, interface, and 4:3 compositions use the host agent's image tools, followed by a check of the actual saved dimensions.
 
 ### Can I use the reference covers as my own work?
 
