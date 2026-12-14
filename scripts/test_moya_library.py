@@ -170,6 +170,26 @@ class MoyaLibraryTests(unittest.TestCase):
         self.assertIsNone(case["likes"])
         self.cli(["show", "--id", "ai:history-only"], expected=2)
 
+    def test_search_stats_only_the_returned_images(self):
+        from argparse import Namespace
+        from unittest.mock import patch
+        import runpy
+        library = runpy.run_path(str(SCRIPT))
+        args = Namespace(query="AI", collection="all", category=None, min_likes=None, order="relevance", limit=1)
+        original = Path.is_file
+        inspected = []
+
+        def record(path):
+            if path.suffix.lower() == ".png":
+                inspected.append(path)
+            return original(path)
+
+        with patch.object(Path, "is_file", record):
+            result = library["search"](self.data_dir.parent.resolve(), args)
+        self.assertGreater(result["matching_records"], 1)
+        self.assertEqual(len(inspected), 1)
+        self.assertTrue(result["results"][0]["image_exists"])
+
     def test_verify_existing_files_dimensions_hashes_and_missing_file(self):
         result = self.data(["verify", "--hashes"])
         self.assertTrue(result["ok"])

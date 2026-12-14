@@ -7,6 +7,7 @@ assets and provenance; their rows never become additional search candidates.
 
 import argparse
 from collections import Counter, defaultdict
+from functools import lru_cache
 import hashlib
 import html
 import json
@@ -54,10 +55,12 @@ class LibraryError(Exception):
     """An expected, concise user-facing library error."""
 
 
+@lru_cache(maxsize=2048)
 def normalize(value):
     return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(value or "")).casefold()).strip()
 
 
+@lru_cache(maxsize=512)
 def phrase_pattern(phrase):
     escaped = re.escape(normalize(phrase))
     if re.search(r"[a-z0-9]", phrase):
@@ -183,7 +186,10 @@ def search(root, args):
         if not coverage:
             continue
         try:
-            case = public_case(root, row)
+            # Validate every reference before deduplication. Only the returned
+            # cases need a separate filesystem stat for their display status.
+            path = image_path(root, row.get("image"))
+            case = dict(row, image_abs=str(path))
         except LibraryError as exc:
             ignored_paths.append({"id": row.get("id"), "error": str(exc)})
             continue
@@ -226,6 +232,8 @@ def search(root, args):
         first["deduplicated_case_ids"] = [case.get("id") for case in cases]
         unique.append(first)
     results = unique[:args.limit]
+    for case in results:
+        case["image_exists"] = Path(case["image_abs"]).is_file()
     return {"analysis": analysis,
             "ranking": "matched topic coverage, then " + ("likes, then relevance" if args.order == "likes" else "relevance, then likes"),
             "filters": {"collection": args.collection, "category": args.category, "min_likes": args.min_likes},
